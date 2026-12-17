@@ -1,0 +1,21 @@
+# Bốc hàng
+
+Bốc hàng theo phiếu đề nghị xuất kho thành phẩm.
+
+### 1. Bốc hàng
+
+* Chọn mục **Xuất TP** → **Bốc hàng**, tìm phiếu đề nghị xuất cần xử lý.
+* Bấm **Bốc hàng** trên dòng phiếu. Hệ thống hiển thị danh sách hàng cần: Mã, Tên, Số lô, Vị trí cần lấy, Lượng cần, Quy cách, Đã lấy, Chênh lệch.
+* Bấm vào từng vị trí để xem danh sách tem còn tồn tại vị trí đó.
+* Quét **Mã giỏ hàng**, sau đó chọn chế độ quét:\
+  \+ **Tem**: quét từng tem kiện (12 ký tự).\
+  \+ **Pallet**: quét 1 tem, hệ thống lấy toàn bộ tem trên cùng pallet/vị trí.
+* Có thể sửa lô (biểu tượng bút chì) hoặc **+** thêm lô, thêm sản phẩm mới.
+* Chọn **Xác nhận**. Nếu bốc vượt số lượng đề nghị, hệ thống cảnh báo trước khi lưu.
+
+### 2. Các nút khác
+
+* **Cập nhật hàng 2 mã**: đồng bộ hàng 2 mã từ hệ thống.
+* **Gửi mail**: gửi báo cáo lô hàng xuất.
+* **In phiếu**: in Phiếu đề nghị xuất hàng khổ A4 kèm mã QR (dùng để quét ở bước [Xuất hàng](xuat-hang.md)).
+* **Xóa**: chỉ xóa được phiếu chưa xuất.

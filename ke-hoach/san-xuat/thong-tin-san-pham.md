@@ -1,0 +1,3 @@
+# Thông tin sản phẩm
+
+Đồng bộ thông tin sản phẩm, xem PDF ký số và **Đẩy định mức** lên FAST.
