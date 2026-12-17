@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Hướng dẫn sử dụng CPC1
+  structure:
+    - type: space
+      key: huong-dan
+      title: Hướng dẫn sử dụng
+      path: huong-dan
+      default: true
+      content:
+        directory: ./
+        language: vi
