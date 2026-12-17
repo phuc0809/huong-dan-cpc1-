@@ -1,5 +1,5 @@
 ---
-description: Kiểm tra chất lượng đầu vào, trong quá trình và đầu ra: lấy mẫu kiểm nghiệm, định tính, kiểm phụ liệu, mẫu BTP/TP, PKN và Kho hóa chất QC.
+description: "Kiểm tra chất lượng đầu vào, trong quá trình và đầu ra: lấy mẫu kiểm nghiệm, định tính, kiểm phụ liệu, mẫu BTP/TP, PKN và Kho hóa chất QC."
 ---
 
 # 9. QC

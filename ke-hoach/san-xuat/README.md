@@ -1,5 +1,5 @@
 ---
-description: Định mức sản phẩm, thông tin sản phẩm và Lệnh sản xuất.
+description: "Định mức sản phẩm, thông tin sản phẩm và Lệnh sản xuất."
 ---
 
 # Kế hoạch sản xuất

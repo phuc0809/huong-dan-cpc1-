@@ -1,5 +1,5 @@
 ---
-description: Kiểm số lượng tồn kho của phụ liệu có 3 hình thức: theo tem, theo lô, theo mã hàng.
+description: "Kiểm số lượng tồn kho của phụ liệu có 3 hình thức: theo tem, theo lô, theo mã hàng."
 ---
 
 # Kiểm kho

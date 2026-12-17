@@ -1,5 +1,5 @@
 ---
-description: Nhập nguyên liệu vào kho từ các nguồn: Nguồn mua từ các nhà cung cấp; Nguồn tự sản xuất của công ty; Nguồn nhập về từ chi nhánh DTP.
+description: "Nhập nguyên liệu vào kho từ các nguồn: Nguồn mua từ các nhà cung cấp; Nguồn tự sản xuất của công ty; Nguồn nhập về từ chi nhánh DTP."
 ---
 
 # Nhập nguyên liệu

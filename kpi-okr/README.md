@@ -1,5 +1,5 @@
 ---
-description: Giao nhận công việc, chỉ tiêu OKR và kết quả KPI.
+description: "Giao nhận công việc, chỉ tiêu OKR và kết quả KPI."
 ---
 
 # 18. KPI-OKR

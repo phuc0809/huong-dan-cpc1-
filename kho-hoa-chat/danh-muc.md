@@ -1,5 +1,5 @@
 ---
-description: Danh mục Hóa chất – Dung môi – Chất chuẩn.
+description: "Danh mục Hóa chất – Dung môi – Chất chuẩn."
 ---
 
 # Danh mục

@@ -1,5 +1,5 @@
 ---
-description: Công nhân khai báo công việc theo ca; quản lý rà soát, duyệt và tổng hợp giờ công.
+description: "Công nhân khai báo công việc theo ca; quản lý rà soát, duyệt và tổng hợp giờ công."
 ---
 
 # 15. Báo cáo ca

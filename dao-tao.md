@@ -1,5 +1,5 @@
 ---
-description: Học tập và thi trên cổng đào tạo trực tuyến.
+description: "Học tập và thi trên cổng đào tạo trực tuyến."
 ---
 
 # 21. Đào tạo

@@ -1,5 +1,5 @@
 ---
-description: Quản lý hồ sơ nhân viên.
+description: "Quản lý hồ sơ nhân viên."
 ---
 
 # Hồ sơ nhân sự

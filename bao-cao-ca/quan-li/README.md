@@ -1,5 +1,5 @@
 ---
-description: Danh sách, Báo cáo nhân công và Cài đặt dành cho Admin sản xuất.
+description: "Danh sách, Báo cáo nhân công và Cài đặt dành cho Admin sản xuất."
 ---
 
 # Quản lí

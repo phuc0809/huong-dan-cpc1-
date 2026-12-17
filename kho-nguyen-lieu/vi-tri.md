@@ -1,5 +1,5 @@
 ---
-description: Tổng hợp tất cả các vị trí trong kho nguyên liệu.
+description: "Tổng hợp tất cả các vị trí trong kho nguyên liệu."
 ---
 
 # Vị trí

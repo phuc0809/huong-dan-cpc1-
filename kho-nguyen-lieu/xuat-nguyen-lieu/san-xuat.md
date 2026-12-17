@@ -1,5 +1,5 @@
 ---
-description: Các nguyên liệu Đạt đủ điều kiện sau kiểm nghiệm sẽ được đưa vào sản xuất.
+description: "Các nguyên liệu Đạt đủ điều kiện sau kiểm nghiệm sẽ được đưa vào sản xuất."
 ---
 
 # Sản xuất

@@ -1,5 +1,5 @@
 ---
-description: Xuất lẻ phụ liệu là xuất một phần nhỏ phụ liệu trong một lô chứa khối lượng lớn.
+description: "Xuất lẻ phụ liệu là xuất một phần nhỏ phụ liệu trong một lô chứa khối lượng lớn."
 ---
 
 # Xuất lẻ

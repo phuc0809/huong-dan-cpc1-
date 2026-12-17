@@ -1,5 +1,5 @@
 ---
-description: Khai báo, tra cứu và quản lý kiện lô nhảy tại xưởng.
+description: "Khai báo, tra cứu và quản lý kiện lô nhảy tại xưởng."
 ---
 
 # 7. QL Lô Nhảy

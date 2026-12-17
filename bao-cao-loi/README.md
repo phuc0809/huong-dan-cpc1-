@@ -1,5 +1,5 @@
 ---
-description: Ghi nhận sự cố phát sinh trong hoặc ngoài dây chuyền sản xuất và theo dõi xử lý giữa các phòng ban.
+description: "Ghi nhận sự cố phát sinh trong hoặc ngoài dây chuyền sản xuất và theo dõi xử lý giữa các phòng ban."
 ---
 
 # 5. Báo cáo lỗi

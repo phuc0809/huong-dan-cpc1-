@@ -1,5 +1,5 @@
 ---
-description: Tiếp nhận hóa đơn FAST do Kế hoạch chuyển sang.
+description: "Tiếp nhận hóa đơn FAST do Kế hoạch chuyển sang."
 ---
 
 # Hóa đơn

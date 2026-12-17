@@ -1,5 +1,5 @@
 ---
-description: Tạo phiếu kiểm kê từng tem phụ liệu, so sánh số lượng trên sổ sách và thực tế chênh nhau là bao nhiêu.
+description: "Tạo phiếu kiểm kê từng tem phụ liệu, so sánh số lượng trên sổ sách và thực tế chênh nhau là bao nhiêu."
 ---
 
 # Tạo phiếu

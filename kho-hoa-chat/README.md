@@ -1,5 +1,5 @@
 ---
-description: Quản lý hóa chất, dung môi, chất chuẩn: phiếu mua, nhập, xuất, danh mục, kiểm kho, thống kê, vị trí.
+description: "Quản lý hóa chất, dung môi, chất chuẩn: phiếu mua, nhập, xuất, danh mục, kiểm kho, thống kê, vị trí."
 ---
 
 # 13. Kho hóa chất

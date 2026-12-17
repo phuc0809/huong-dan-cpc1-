@@ -1,5 +1,5 @@
 ---
-description: Điều phối mua hàng, kế hoạch sản xuất, xuất vật tư và đánh giá nhà cung cấp.
+description: "Điều phối mua hàng, kế hoạch sản xuất, xuất vật tư và đánh giá nhà cung cấp."
 ---
 
 # 11. Kế hoạch

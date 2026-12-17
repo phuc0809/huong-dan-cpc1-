@@ -1,5 +1,5 @@
 ---
-description: Nghiệp vụ đăng ký thuốc: Order TTNL, HPHLS, DMF, Rà soát và danh mục sản phẩm đăng ký.
+description: "Nghiệp vụ đăng ký thuốc: Order TTNL, HPHLS, DMF, Rà soát và danh mục sản phẩm đăng ký."
 ---
 
 # NL & Sản phẩm đăng ký

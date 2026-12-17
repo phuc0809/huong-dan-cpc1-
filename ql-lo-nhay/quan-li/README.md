@@ -1,5 +1,5 @@
 ---
-description: Các màn hình quản trị dành cho Quản lý sản xuất, Kế hoạch, QA, Kho TP.
+description: "Các màn hình quản trị dành cho Quản lý sản xuất, Kế hoạch, QA, Kho TP."
 ---
 
 # Quản lí

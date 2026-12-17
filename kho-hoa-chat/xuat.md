@@ -1,5 +1,5 @@
 ---
-description: Xuất hóa chất bằng cách quét mã QR tem.
+description: "Xuất hóa chất bằng cách quét mã QR tem."
 ---
 
 # Xuất hóa chất

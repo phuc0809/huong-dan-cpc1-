@@ -1,5 +1,5 @@
 ---
-description: Đánh giá nhà cung cấp, danh mục hàng, kiểm phụ liệu, ĐKBQ-CQ, thông báo, COA/MOA.
+description: "Đánh giá nhà cung cấp, danh mục hàng, kiểm phụ liệu, ĐKBQ-CQ, thông báo, COA/MOA."
 ---
 
 # Đánh giá NCC & Hồ sơ

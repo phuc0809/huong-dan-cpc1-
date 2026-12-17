@@ -1,5 +1,5 @@
 ---
-description: Đơn hàng mua, phiếu mua, test kiện và xác nhận chứng từ.
+description: "Đơn hàng mua, phiếu mua, test kiện và xác nhận chứng từ."
 ---
 
 # Mua hàng & Chứng từ nhập

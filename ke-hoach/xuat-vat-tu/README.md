@@ -1,5 +1,5 @@
 ---
-description: Phiếu xuất, Xuất SX PL, XBS-NTL, Xuất mẫu KN, ĐCT-ĐCG, NL/PL thay thế.
+description: "Phiếu xuất, Xuất SX PL, XBS-NTL, Xuất mẫu KN, ĐCT-ĐCG, NL/PL thay thế."
 ---
 
 # Xuất vật tư & Điều chỉnh

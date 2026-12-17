@@ -1,5 +1,5 @@
 ---
-description: Hồ sơ nhân sự, đánh giá, bàn giao và thông tin cá nhân.
+description: "Hồ sơ nhân sự, đánh giá, bàn giao và thông tin cá nhân."
 ---
 
 # 19. Nhân sự

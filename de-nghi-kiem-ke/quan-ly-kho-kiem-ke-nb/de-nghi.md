@@ -1,5 +1,5 @@
 ---
-description: Hướng dẫn Thêm mới phiếu đề nghị kiểm kê.
+description: "Hướng dẫn Thêm mới phiếu đề nghị kiểm kê."
 ---
 
 # Đề nghị

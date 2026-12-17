@@ -1,5 +1,5 @@
 ---
-description: Nhập lô hóa chất vào kho và in tem QR.
+description: "Nhập lô hóa chất vào kho và in tem QR."
 ---
 
 # Nhập hóa chất

@@ -1,5 +1,5 @@
 ---
-description: Tiếp nhận mẫu nguyên liệu R&D gửi kiểm nghiệm.
+description: "Tiếp nhận mẫu nguyên liệu R&D gửi kiểm nghiệm."
 ---
 
 # Kho RD

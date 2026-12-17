@@ -1,5 +1,5 @@
 ---
-description: Tiếp nhận hóa đơn, quản lý nhà cung cấp, duyệt đề nghị thanh toán và thẩm định phiếu ĐCT-ĐCG.
+description: "Tiếp nhận hóa đơn, quản lý nhà cung cấp, duyệt đề nghị thanh toán và thẩm định phiếu ĐCT-ĐCG."
 ---
 
 # 12. Kế toán

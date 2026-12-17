@@ -1,5 +1,5 @@
 ---
-description: Tổng hợp tất cả các vị trí trong kho phụ liệu. Có thể xem, thêm mới, chỉnh sửa và điều chuyển vị trí.
+description: "Tổng hợp tất cả các vị trí trong kho phụ liệu. Có thể xem, thêm mới, chỉnh sửa và điều chuyển vị trí."
 ---
 
 # Vị trí

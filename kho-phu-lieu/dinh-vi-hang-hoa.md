@@ -1,5 +1,5 @@
 ---
-description: Định vị hàng hóa vào vị trí bảo quản.
+description: "Định vị hàng hóa vào vị trí bảo quản."
 ---
 
 # Định vị hàng hóa

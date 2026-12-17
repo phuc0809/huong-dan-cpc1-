@@ -1,5 +1,5 @@
 ---
-description: Nhập, xuất, vị trí và kiểm kho nguyên liệu nghiên cứu.
+description: "Nhập, xuất, vị trí và kiểm kho nguyên liệu nghiên cứu."
 ---
 
 # Quản lý kho NLNC

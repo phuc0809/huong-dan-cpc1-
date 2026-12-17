@@ -1,5 +1,5 @@
 ---
-description: Đăng ký nghỉ phép, nghỉ không lương, làm bù, nghỉ ốm, thai sản…
+description: "Đăng ký nghỉ phép, nghỉ không lương, làm bù, nghỉ ốm, thai sản…"
 ---
 
 # Đăng ký lịch làm việc

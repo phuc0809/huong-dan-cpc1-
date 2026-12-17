@@ -1,5 +1,5 @@
 ---
-description: Mục này tổng hợp danh sách các phiếu đề nghị xuất lẻ nguyên liệu/phụ liệu/thành phẩm của Bộ phận Kế hoạch.
+description: "Mục này tổng hợp danh sách các phiếu đề nghị xuất lẻ nguyên liệu/phụ liệu/thành phẩm của Bộ phận Kế hoạch."
 ---
 
 # Xuất lẻ - Kế Hoạch

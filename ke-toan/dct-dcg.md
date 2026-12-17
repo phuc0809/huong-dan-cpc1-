@@ -1,5 +1,5 @@
 ---
-description: Thẩm định phiếu Điều chỉnh tăng / Điều chỉnh giảm nguyên liệu, phụ liệu do Kho gửi lên.
+description: "Thẩm định phiếu Điều chỉnh tăng / Điều chỉnh giảm nguyên liệu, phụ liệu do Kho gửi lên."
 ---
 
 # ĐCT-ĐCG

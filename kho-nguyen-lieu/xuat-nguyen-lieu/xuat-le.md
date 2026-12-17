@@ -1,5 +1,5 @@
 ---
-description: Xuất lẻ nguyên liệu là xuất một phần nhỏ nguyên liệu trong một lô chứa khối lượng lớn, ví dụ như khi: Xuất mẫu cho RD; Xuất kiểm nghiệm; Xuất trả NCC; Xuất hủy NL cận date;...
+description: "Xuất lẻ nguyên liệu là xuất một phần nhỏ nguyên liệu trong một lô chứa khối lượng lớn, ví dụ như khi: Xuất mẫu cho RD; Xuất kiểm nghiệm; Xuất trả NCC; Xuất hủy NL cận date;..."
 ---
 
 # Xuất lẻ

@@ -1,5 +1,5 @@
 ---
-description: Quản trị danh mục dùng chung cho Báo cáo lỗi.
+description: "Quản trị danh mục dùng chung cho Báo cáo lỗi."
 ---
 
 # Cài đặt

@@ -1,5 +1,5 @@
 ---
-description: Tra cứu và ban hành văn bản quy định nội bộ.
+description: "Tra cứu và ban hành văn bản quy định nội bộ."
 ---
 
 # Quy định

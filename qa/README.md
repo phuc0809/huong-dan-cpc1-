@@ -1,5 +1,5 @@
 ---
-description: Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên phụ liệu, lấy mẫu kiểm nghiệm đến hồ sơ lô và nhãn kiện thành phẩm.
+description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên phụ liệu, lấy mẫu kiểm nghiệm đến hồ sơ lô và nhãn kiện thành phẩm."
 ---
 
 # 8. QA

@@ -1,5 +1,5 @@
 ---
-description: Các phòng ban đề xuất xuất lẻ nguyên liệu (NL) hoặc phụ liệu (PL) từ kho tổng để phục vụ nghiên cứu, kiểm nghiệm, sản xuất, kế hoạch.
+description: "Các phòng ban đề xuất xuất lẻ nguyên liệu (NL) hoặc phụ liệu (PL) từ kho tổng để phục vụ nghiên cứu, kiểm nghiệm, sản xuất, kế hoạch."
 ---
 
 # 6. Order ra lẻ NL & Xuất PL

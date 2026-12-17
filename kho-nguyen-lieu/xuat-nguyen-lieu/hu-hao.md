@@ -1,5 +1,5 @@
 ---
-description: Trong quá trình lưu kho, vận chuyển hoặc sản xuất có thể gây hao hụt nguyên liệu. Tạo phiếu hư hao để báo cáo và có minh chứng cho sự giảm sút này.
+description: "Trong quá trình lưu kho, vận chuyển hoặc sản xuất có thể gây hao hụt nguyên liệu. Tạo phiếu hư hao để báo cáo và có minh chứng cho sự giảm sút này."
 ---
 
 # Hư hao

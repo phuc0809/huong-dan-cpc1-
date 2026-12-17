@@ -1,5 +1,5 @@
 ---
-description: Sau khi nhập nguyên liệu, cần phải lấy mẫu để kiểm nghiệm nguyên liệu có Đạt/Không đạt tiêu chuẩn trước khi đưa vào sản xuất.
+description: "Sau khi nhập nguyên liệu, cần phải lấy mẫu để kiểm nghiệm nguyên liệu có Đạt/Không đạt tiêu chuẩn trước khi đưa vào sản xuất."
 ---
 
 # Kiểm nghiệm

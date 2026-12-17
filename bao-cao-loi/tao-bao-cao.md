@@ -1,5 +1,5 @@
 ---
-description: Mọi nhân viên đều có thể tạo báo cáo lỗi về nguyên phụ liệu, máy móc, môi trường, con người, hồ sơ, thành phẩm…
+description: "Mọi nhân viên đều có thể tạo báo cáo lỗi về nguyên phụ liệu, máy móc, môi trường, con người, hồ sơ, thành phẩm…"
 ---
 
 # Tạo báo cáo lỗi

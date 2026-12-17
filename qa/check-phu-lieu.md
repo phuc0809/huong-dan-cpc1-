@@ -1,5 +1,5 @@
 ---
-description: Kiểm tra phụ liệu đầu vào và đầu chuyền.
+description: "Kiểm tra phụ liệu đầu vào và đầu chuyền."
 ---
 
 # Check phụ liệu

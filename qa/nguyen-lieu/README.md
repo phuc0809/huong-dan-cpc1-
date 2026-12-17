@@ -1,5 +1,5 @@
 ---
-description: Các màn hình QA quản lý nguyên liệu: Lấy mẫu, Thay thế, Danh mục NL, ĐKBQ-CQ, Lấy mẫu định tính.
+description: "Các màn hình QA quản lý nguyên liệu: Lấy mẫu, Thay thế, Danh mục NL, ĐKBQ-CQ, Lấy mẫu định tính."
 ---
 
 # Nguyên liệu

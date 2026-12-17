@@ -1,5 +1,5 @@
 ---
-description: Quản lý hóa chất dùng tại phòng QC.
+description: "Quản lý hóa chất dùng tại phòng QC."
 ---
 
 # Kho hóa chất QC

@@ -1,5 +1,5 @@
 ---
-description: Sau khi nhập phụ liệu, cần phải lấy mẫu để kiểm nghiệm phụ liệu có Đạt/Không đạt tiêu chuẩn trước khi đưa vào sản xuất.
+description: "Sau khi nhập phụ liệu, cần phải lấy mẫu để kiểm nghiệm phụ liệu có Đạt/Không đạt tiêu chuẩn trước khi đưa vào sản xuất."
 ---
 
 # Kiểm nghiệm

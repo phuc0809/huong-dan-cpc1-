@@ -1,5 +1,5 @@
 ---
-description: Danh sách tổng hợp tất cả các phiếu xuất phụ liệu với các thông tin quan trọng (mục đích xuất, lệnh sx, tên sản phẩm, tên phụ liệu, lô, lượng xuất, ngày lấy,...).
+description: "Danh sách tổng hợp tất cả các phiếu xuất phụ liệu với các thông tin quan trọng (mục đích xuất, lệnh sx, tên sản phẩm, tên phụ liệu, lô, lượng xuất, ngày lấy,...)."
 ---
 
 # Thống kê

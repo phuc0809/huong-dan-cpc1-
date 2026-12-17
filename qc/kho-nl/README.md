@@ -1,5 +1,5 @@
 ---
-description: Kiểm nghiệm nguyên liệu: lấy mẫu, theo dõi mẫu, định tính, cảnh báo và ĐKBQ-CQ.
+description: "Kiểm nghiệm nguyên liệu: lấy mẫu, theo dõi mẫu, định tính, cảnh báo và ĐKBQ-CQ."
 ---
 
 # Kho NL

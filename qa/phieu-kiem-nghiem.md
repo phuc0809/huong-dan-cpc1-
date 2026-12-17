@@ -1,5 +1,5 @@
 ---
-description: Upload và lưu trữ file Phiếu kiểm nghiệm (PKN) theo mã sản phẩm và số lô.
+description: "Upload và lưu trữ file Phiếu kiểm nghiệm (PKN) theo mã sản phẩm và số lô."
 ---
 
 # Phiếu kiểm nghiệm

@@ -1,5 +1,5 @@
 ---
-description: Nghiên cứu & Phát triển: tìm nguồn nguyên liệu nghiên cứu, gửi test mẫu, kho NLNC, nguyên liệu và sản phẩm đăng ký.
+description: "Nghiên cứu & Phát triển: tìm nguồn nguyên liệu nghiên cứu, gửi test mẫu, kho NLNC, nguyên liệu và sản phẩm đăng ký."
 ---
 
 # 10. RD

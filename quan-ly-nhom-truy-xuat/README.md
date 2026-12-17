@@ -1,5 +1,5 @@
 ---
-description: Quản lý thành viên nhóm và truy xuất nguồn gốc sản phẩm.
+description: "Quản lý thành viên nhóm và truy xuất nguồn gốc sản phẩm."
 ---
 
 # 20. Quản lý nhóm & Truy xuất

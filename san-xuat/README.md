@@ -1,5 +1,5 @@
 ---
-description: Các nghiệp vụ tại xưởng: lĩnh nguyên phụ liệu, kiểm nhận, pallet, mã thùng, in nhãn kiện.
+description: "Các nghiệp vụ tại xưởng: lĩnh nguyên phụ liệu, kiểm nhận, pallet, mã thùng, in nhãn kiện."
 ---
 
 # 14. Sản xuất

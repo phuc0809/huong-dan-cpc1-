@@ -1,5 +1,5 @@
 ---
-description: Đồng bộ phiếu mua hóa chất từ FAST.
+description: "Đồng bộ phiếu mua hóa chất từ FAST."
 ---
 
 # Phiếu mua

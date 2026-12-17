@@ -1,5 +1,5 @@
 ---
-description: Xuất bổ sung khi RD/xưởng SX cần thêm nguyên liệu phát sinh trong quá trình. Nhập trả lại khi RD đã hoàn thành kiểm nghiệm hoặc xưởng đã sản xuất đủ số lượng thành phẩm nhưng vẫn còn dư nguyên liệu.
+description: "Xuất bổ sung khi RD/xưởng SX cần thêm nguyên liệu phát sinh trong quá trình. Nhập trả lại khi RD đã hoàn thành kiểm nghiệm hoặc xưởng đã sản xuất đủ số lượng thành phẩm nhưng vẫn còn dư nguyên liệu."
 ---
 
 # Xuất bổ sung (XBS) - Nhập trả lại (NTL)

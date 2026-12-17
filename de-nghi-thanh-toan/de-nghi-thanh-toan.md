@@ -1,5 +1,5 @@
 ---
-description: Hướng dẫn Thêm mới phiếu đề nghị thanh toán (cho phép tất cả các bộ phận truy cập).
+description: "Hướng dẫn Thêm mới phiếu đề nghị thanh toán (cho phép tất cả các bộ phận truy cập)."
 ---
 
 # Đề nghị thanh toán

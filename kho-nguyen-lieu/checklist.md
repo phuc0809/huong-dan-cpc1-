@@ -1,5 +1,5 @@
 ---
-description: Mục này tổng hợp lại toàn bộ các phiếu checklist hàng hóa với các thông tin đầy đủ của lô hàng, các điều kiện Đạt/Không đạt,...
+description: "Mục này tổng hợp lại toàn bộ các phiếu checklist hàng hóa với các thông tin đầy đủ của lô hàng, các điều kiện Đạt/Không đạt,..."
 ---
 
 # Checklist

@@ -1,5 +1,5 @@
 ---
-description: Đề xuất tìm nguồn, chốt nguồn và test mẫu nguyên liệu nghiên cứu.
+description: "Đề xuất tìm nguồn, chốt nguồn và test mẫu nguyên liệu nghiên cứu."
 ---
 
 # Nguyên liệu nghiên cứu (NLNC)

@@ -1,5 +1,5 @@
 ---
-description: Hướng dẫn Thêm mới phiếu đề nghị thanh toán (chỉ cho phép bộ phận Kế hoạch truy cập).
+description: "Hướng dẫn Thêm mới phiếu đề nghị thanh toán (chỉ cho phép bộ phận Kế hoạch truy cập)."
 ---
 
 # Đề nghị

@@ -1,5 +1,5 @@
 ---
-description: Kiểm tra thành phẩm và phát hành phiếu kiểm nghiệm.
+description: "Kiểm tra thành phẩm và phát hành phiếu kiểm nghiệm."
 ---
 
 # Kho TP
