@@ -10,4 +10,4 @@ description: "Kiểm nghiệm nguyên liệu: lấy mẫu, theo dõi mẫu, đ�
 * [Mẫu KN](mau-kiem-nghiem.md)
 * [Mẫu định tính](dinh-tinh.md)
 * [NL cảnh báo](canh-bao.md)
-* [ĐKBQ-CQ](dkbq-cq.md)
+* [ĐKBQ-CQ NL](dkbq-cq.md)
