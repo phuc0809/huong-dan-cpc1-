@@ -104,6 +104,7 @@
     * [Đánh giá ban đầu](qa/nguyen-lieu/danh-gia-ban-dau.md)
     * [Lấy mẫu](qa/nguyen-lieu/lay-mau.md)
     * [Thay thế](qa/nguyen-lieu/thay-the.md)
+    * [Thay thế 2](qa/nguyen-lieu/thay-the-2.md)
     * [Danh mục NL](qa/nguyen-lieu/danh-muc-nl.md)
     * [ĐKBQ-CQ](qa/nguyen-lieu/dkbq-cq.md)
     * [Lấy mẫu định tính](qa/nguyen-lieu/lay-mau-dinh-tinh.md)
