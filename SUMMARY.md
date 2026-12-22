@@ -117,6 +117,7 @@
     * [Mẫu KN](qa/phu-lieu/mau-kn.md)
   * [Báo cáo nhập TP](qa/bao-cao-nhap-tp.md)
   * [TP chờ xử lý](qa/tp-cho-xu-ly.md)
+  * [Checklist xuất xưởng](qa/checklist-xuat-xuong.md)
   * [Số đăng ký](qa/so-dang-ky.md)
   * [Sản phẩm](qa/san-pham.md)
   * [QĐPL Sản phẩm](qa/qdpl-san-pham.md)
