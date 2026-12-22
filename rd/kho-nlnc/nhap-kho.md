@@ -4,7 +4,7 @@ Nhập NLNC từ 3 nguồn (mẫu test, phiếu ra lẻ kho SX, nhập trực ti
 
 * Chọn **RD** → **Nguyên liệu NC** → **Quản lý kho NLNC** → **Nhập kho** để xem các lô đã nhập: trạng thái, mã BFO, vị trí, mã phụ, mã tem, nguyên liệu, NCode, số lô, nhà sản xuất, KL tịnh ban đầu, KL cả bì, KL bì, KL tồn tịnh, INN, NSX...
 * Thanh công cụ: **Quét mã QR**, **Thêm mới**, **Nhập kho từ D**, lọc **Thiếu thông tin**, lọc **NL hết tồn**, tải lại. Lọc theo vị trí, nguyên liệu/lô và khoảng ngày. Bấm **Xuất Excel** hoặc **Xuất Excel HSL** để tải danh sách, **Cột** để chọn cột hiển thị.
-* Ở cột Thao tác: nút xanh để in tem, thùng rác để xóa.
+* Ở cột Thao tác: nút xanh (tờ giấy có bút) để sửa, thùng rác để xóa.
 * Bấm mũi tên đầu dòng để xem **Lịch sử sử dụng** của lô: lượng ban đầu, lượng dùng, lượng tồn, ngày tạo, người tạo, ghi chú.
 
 ![Danh sách nhập kho](../../.gitbook/assets/rd-kho-nlnc-nhap-kho/1-danh-sach.png)
