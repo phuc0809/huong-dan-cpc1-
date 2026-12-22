@@ -101,6 +101,7 @@
 * [8. QA](qa/README.md)
   * [Báo cáo lỗi](qa/bao-cao-loi.md)
   * [Nguyên liệu](qa/nguyen-lieu/README.md)
+    * [Đánh giá ban đầu](qa/nguyen-lieu/danh-gia-ban-dau.md)
     * [Lấy mẫu](qa/nguyen-lieu/lay-mau.md)
     * [Thay thế](qa/nguyen-lieu/thay-the.md)
     * [Danh mục NL](qa/nguyen-lieu/danh-muc-nl.md)
