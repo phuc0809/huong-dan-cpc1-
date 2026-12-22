@@ -15,6 +15,10 @@
 
 ![Thêm mới nguyên liệu](../../.gitbook/assets/qa-danh-muc-nl/2-them-moi.png)
 
+* Cuộn xuống cuối hộp thoại để nhập **ĐKBQ ĐB** (điều kiện bảo quản đặc biệt), **Ghi chú**, và bật **Nguyên liệu mẫu** nếu là nguyên liệu mẫu. Chọn **Xác nhận** để lưu.
+
+![Phần cuối hộp thoại Thêm mới nguyên liệu](../../.gitbook/assets/qa-danh-muc-nl/4-them-moi-cuoi.png)
+
 ## Phân công người phụ trách
 
 * Click biểu tượng hình người màu xanh ở cột Thao tác để mở **Người phụ trách**.
