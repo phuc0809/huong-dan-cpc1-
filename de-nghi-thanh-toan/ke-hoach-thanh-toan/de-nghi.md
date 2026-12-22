@@ -15,9 +15,7 @@ Các bước thực hiện Thêm mới phiếu:
 
 Hướng dẫn chi tiết điền phiếu như sau:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![Tạo đề nghị thanh toán](../../.gitbook/assets/de-nghi-thanh-toan/2-tao-de-nghi.png)
 
 * Bắt buộc lựa chọn 1 loại đề nghị. (Lưu ý: "Tạm ứng" không có nút đọc file PDF, danh sách hóa đơn và chỉ dành cho vị trí nhân viên).
 * Có thể đọc file hóa đơn PDF và tự động điền các thông tin đã có sẵn vào phiếu đề nghị.
@@ -31,9 +29,7 @@ Hướng dẫn chi tiết điền phiếu như sau:
   \+ Nếu là tiền tệ VND: các bước không có gì thay đổi\
   \+ Nếu là tiền tệ nước ngoài: cần nhập thêm thông tin Mã Swift, Phí chuyển tiền (nếu có Ngân hàng trung gian → nhập tên ngân hàng và mã swift).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![Thêm hóa đơn](../../.gitbook/assets/de-nghi-thanh-toan/3-them-hoa-don.png)
 
 Điền thông tin "Thêm mới hóa đơn":
 

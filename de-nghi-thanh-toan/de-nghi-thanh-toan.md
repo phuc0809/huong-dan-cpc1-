@@ -6,17 +6,14 @@ description: "Hướng dẫn Thêm mới phiếu đề nghị thanh toán (cho p
 
 Các bước thực hiện Thêm mới phiếu:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![Danh sách đề nghị thanh toán](../.gitbook/assets/de-nghi-thanh-toan/1-danh-sach.png)
 
 * Chọn mục Đề nghị thanh toán → click nút "Thêm mới" → Hệ thống hiển thị phiếu đề nghị thanh toán.
+* Người có quyền duyệt click nút duyệt ở cột Thao tác, chọn "Duyệt" hoặc "Kế toán trưởng duyệt".
 
 Hướng dẫn chi tiết điền phiếu như sau:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![Tạo đề nghị thanh toán](../.gitbook/assets/de-nghi-thanh-toan/2-tao-de-nghi.png)
 
 * Bắt buộc lựa chọn 1 loại đề nghị. (Lưu ý: "Tạm ứng" không có nút đọc file PDF, danh sách hóa đơn và chỉ dành cho vị trí nhân viên).
 * Bắt buộc chọn nhóm bộ phận tạo phiếu từ danh sách đổ xuống.
@@ -31,9 +28,7 @@ Hướng dẫn chi tiết điền phiếu như sau:
   \+ Nếu là tiền tệ VND: các bước không có gì thay đổi\
   \+ Nếu là tiền tệ nước ngoài: cần nhập thêm thông tin Mã Swift, Phí chuyển tiền (nếu có Ngân hàng trung gian → nhập tên ngân hàng và mã swift).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![Thêm hóa đơn](../.gitbook/assets/de-nghi-thanh-toan/3-them-hoa-don.png)
 
 Điền thông tin "Thêm mới hóa đơn":
 
