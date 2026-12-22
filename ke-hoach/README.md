@@ -16,7 +16,6 @@ Các mục xếp theo thứ tự trên menu phần mềm.
 * [NL thay thế 2](thay-the/nl-thay-the-2.md)
 * [PL thay thế](thay-the/pl-thay-the.md)
 * [Xuất SX PL](xuat-vat-tu/xuat-sx-pl.md)
-* [XBS-NTL NL](xuat-vat-tu/xbs-ntl-nl-pl.md)
 * [XBS-NTL](xbs-ntl/README.md)
 * [Xuất mẫu KN](xuat-mau-kn/README.md)
 * [ĐCT-ĐCG](dct-dcg/README.md)

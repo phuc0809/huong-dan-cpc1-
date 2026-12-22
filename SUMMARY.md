@@ -208,7 +208,6 @@
   * [NL thay thế 2](ke-hoach/thay-the/nl-thay-the-2.md)
   * [PL thay thế](ke-hoach/thay-the/pl-thay-the.md)
   * [Xuất SX PL](ke-hoach/xuat-vat-tu/xuat-sx-pl.md)
-  * [XBS-NTL NL](ke-hoach/xuat-vat-tu/xbs-ntl-nl-pl.md)
   * [XBS-NTL](ke-hoach/xbs-ntl/README.md)
     * [Nguyên liệu](ke-hoach/xbs-ntl/nguyen-lieu.md)
     * [Phụ liệu](ke-hoach/xbs-ntl/phu-lieu.md)
