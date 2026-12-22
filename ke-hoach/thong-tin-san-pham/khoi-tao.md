@@ -4,4 +4,4 @@
 * Tìm kiếm, lọc theo **Trạng thái** (**Đề nghị**, **Chỉnh sửa**). Bấm **Xuất Excel** để tải danh sách, **Cột** để chọn cột hiển thị.
 * Ở cột Thao tác: **Trao đổi** (chấm đỏ báo có tin nhắn mới) và **Duyệt**.
 
-![Khởi tạo thông tin sản phẩm](../../../.gitbook/assets/kh-tt-sp-khoi-tao/1-danh-sach.png)
+![Khởi tạo thông tin sản phẩm](../../.gitbook/assets/kh-tt-sp-khoi-tao/1-danh-sach.png)
