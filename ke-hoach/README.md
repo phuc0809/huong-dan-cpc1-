@@ -17,7 +17,7 @@ Các mục xếp theo thứ tự trên menu phần mềm.
 * [XBS-NTL NL](xuat-vat-tu/xbs-ntl-nl-pl.md)
 * [XBS-NTL](xbs-ntl/README.md)
 * [Xuất mẫu KN](xuat-mau-kn/README.md)
-* [ĐCT-ĐCG (NL / PL)](xuat-vat-tu/dct-dcg-nl-pl.md)
+* [ĐCT-ĐCG](dct-dcg/README.md)
 * [Thông báo](nha-cung-cap/thong-bao.md)
 * [Thông tin sản phẩm](thong-tin-san-pham/README.md)
 * [COA / MOA](nha-cung-cap/coa-moa.md)

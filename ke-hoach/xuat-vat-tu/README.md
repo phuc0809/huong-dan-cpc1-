@@ -8,5 +8,5 @@ description: "Phiếu xuất, Xuất SX PL, XBS-NTL, Xuất mẫu KN, ĐCT-ĐCG,
 * [Xuất SX PL](xuat-sx-pl.md)
 * [XBS-NTL (NL / PL)](xbs-ntl-nl-pl.md)
 * [Xuất mẫu KN (NL / PL)](../xuat-mau-kn/README.md)
-* [ĐCT-ĐCG (NL / PL)](dct-dcg-nl-pl.md)
+* [ĐCT-ĐCG (NL / PL)](../dct-dcg/README.md)
 * [NL / PL thay thế](nl-pl-thay-the.md)
