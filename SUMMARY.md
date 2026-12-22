@@ -115,6 +115,8 @@
     * [Quản lý phụ liệu](qa/phu-lieu/quan-ly.md)
     * [ĐKBQ-CQ](qa/phu-lieu/dkbq-cq.md)
     * [Mẫu KN](qa/phu-lieu/mau-kn.md)
+  * [Báo cáo nhập TP](qa/bao-cao-nhap-tp.md)
+  * [TP chờ xử lý](qa/tp-cho-xu-ly.md)
   * [Số đăng ký](qa/so-dang-ky.md)
   * [Sản phẩm](qa/san-pham.md)
   * [QĐPL Sản phẩm](qa/qdpl-san-pham.md)

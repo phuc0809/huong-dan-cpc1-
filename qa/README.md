@@ -7,6 +7,8 @@ description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên
 * [Báo cáo lỗi](bao-cao-loi.md): Danh sách, thêm mới, theo dõi và xử lý ticket báo cáo lỗi.
 * [Nguyên liệu](nguyen-lieu/README.md): Các màn hình QA quản lý nguyên liệu: Lấy mẫu, Thay thế, Danh mục NL, ĐKBQ-CQ, Lấy mẫu định tính.
 * [Phụ liệu](phu-lieu/README.md): Check phụ liệu, Quản lý phụ liệu, ĐKBQ-CQ, Mẫu KN.
+* [Báo cáo nhập TP](bao-cao-nhap-tp.md)
+* [TP chờ xử lý](tp-cho-xu-ly.md)
 * [Số đăng ký](so-dang-ky.md)
 * [Sản phẩm](san-pham.md)
 * [QĐPL Sản phẩm](qdpl-san-pham.md)
