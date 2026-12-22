@@ -99,6 +99,7 @@
     * [Định mức theo lô](ql-lo-nhay/quan-li/dinh-muc-theo-lo.md)
     * [Danh sách](ql-lo-nhay/quan-li/danh-sach.md)
 * [8. QA](qa/README.md)
+  * [Báo cáo lỗi](qa/bao-cao-loi.md)
   * [Nguyên liệu](qa/nguyen-lieu/README.md)
     * [Lấy mẫu](qa/nguyen-lieu/lay-mau.md)
     * [Thay thế](qa/nguyen-lieu/thay-the.md)
