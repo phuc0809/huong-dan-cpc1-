@@ -203,7 +203,6 @@
     * [Hóa chất](ke-hoach/danh-muc-hang/hoa-chat.md)
     * [Thành phẩm](ke-hoach/danh-muc-hang/thanh-pham.md)
     * [Thiết bị](ke-hoach/danh-muc-hang/thiet-bi.md)
-  * [Kiểm phụ liệu & Checklist](ke-hoach/nha-cung-cap/kiem-phu-lieu-checklist.md)
   * [NL thay thế](ke-hoach/thay-the/nl-thay-the.md)
   * [NL thay thế 2](ke-hoach/thay-the/nl-thay-the-2.md)
   * [PL thay thế](ke-hoach/thay-the/pl-thay-the.md)

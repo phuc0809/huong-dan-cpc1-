@@ -11,7 +11,6 @@ Các mục xếp theo thứ tự trên menu phần mềm.
 * [Đơn hàng mua](mua-hang/don-hang-mua/README.md)
 * [Xác nhận chứng từ](mua-hang/xac-nhan-chung-tu/README.md)
 * [Danh mục hàng](danh-muc-hang/README.md)
-* [Kiểm phụ liệu & Checklist](nha-cung-cap/kiem-phu-lieu-checklist.md)
 * [NL thay thế](thay-the/nl-thay-the.md)
 * [NL thay thế 2](thay-the/nl-thay-the-2.md)
 * [PL thay thế](thay-the/pl-thay-the.md)
