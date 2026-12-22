@@ -13,6 +13,8 @@
 
 ![Phần đầu phiếu checklist xuất TP](../.gitbook/assets/qa-checklist-xuat-xuong/2-phieu-dau.png)
 
+![Phần giữa phiếu checklist xuất TP](../.gitbook/assets/qa-checklist-xuat-xuong/2b-phieu-giua.png)
+
 * Ở phần **Kết luận**, chọn lô sản phẩm **ĐẠT**, **KHÔNG ĐẠT** hoặc **cần XEM XÉT ĐÁNH GIÁ LẠI**. Thêm ảnh (tối đa 5 ảnh, mỗi ảnh nhỏ hơn 5MB), nhập ghi chú rồi chọn **Xác nhận**.
 
 ![Phần cuối phiếu checklist xuất TP](../.gitbook/assets/qa-checklist-xuat-xuong/3-phieu-cuoi.png)
