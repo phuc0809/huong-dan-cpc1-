@@ -8,11 +8,17 @@ Quy trình chung: **Bộ phận tạo phiếu → Quản lý bộ phận duyệt
 
 ### 1. Tạo phiếu đề nghị
 
-* Chọn mục **Ra lẻ NL** (hoặc **Order xuất PL**) → **Thêm mới**.
+* Chọn mục **Order ra lẻ** (hoặc **Ra lẻ NL** / **Order xuất PL** trong menu của phòng ban) → **Thêm mới**. Các thẻ trạng thái phía trên cho biết số phiếu ở từng bước, click vào để lọc nhanh.
+
+![Danh sách Order ra lẻ](.gitbook/assets/order-ra-le/1-danh-sach.png)
+
 * Ở menu chung phải chọn **Bộ phận** (RD, QA, QC, Xưởng SX, KH…). Ở menu riêng của từng phòng ban, bộ phận được gán tự động.
 * Chọn nguyên liệu/phụ liệu, nhập số lượng, mục đích sử dụng.
 * Với nguyên liệu: bắt buộc nhập **Bao bì ra lẻ** và **Điều kiện bảo quản**.
+* Nhập **Lý do xuất** (dùng làm diễn giải khi đẩy FAST).
 * Chọn **Xác nhận** để lưu phiếu.
+
+![Thêm mới phiếu order](.gitbook/assets/order-ra-le/2-them-moi.png)
 
 ### 2. Duyệt phiếu
 
