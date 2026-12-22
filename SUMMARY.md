@@ -123,6 +123,7 @@
   * [Sản phẩm](qa/san-pham.md)
   * [QĐPL Sản phẩm](qa/qdpl-san-pham.md)
   * [Phiếu kiểm nghiệm](qa/phieu-kiem-nghiem.md)
+  * [Thông báo thay đổi](qa/thong-bao-thay-doi.md)
   * [Lệnh sản xuất](qa/lenh-san-xuat.md)
   * [Hồ sơ lô](qa/ho-so-lo.md)
   * [Tạo nhãn kiện](qa/tao-nhan-kien.md)
