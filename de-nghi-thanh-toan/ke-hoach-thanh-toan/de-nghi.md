@@ -6,9 +6,7 @@ description: "Hướng dẫn Thêm mới phiếu đề nghị thanh toán (chỉ
 
 Các bước thực hiện Thêm mới phiếu:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/de-nghi-thanh-toan-ke-hoach-thanh-toan-de-nghi-1.png)
 
 * Chọn Kế hoạch → mục Thanh toán → chọn Đề nghị.
 * Click nút "Thêm mới" → Hệ thống hiển thị phiếu "Thêm mới đề nghị thanh toán"
@@ -36,8 +34,6 @@ Hướng dẫn chi tiết điền phiếu như sau:
 * Trước khi nhập / chọn "Số hóa đơn", bắt buộc lựa chọn 1 loại hóa đơn (nếu không chọn, hệ thống sẽ cảnh báo lỗi)
 * Có thể nhập thông tin thủ công (nếu muốn thêm mới hóa đơn chưa có trong danh sách) hoặc lựa chọn theo số hóa đơn có trong danh sách với các thông tin đã có sẵn.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/de-nghi-thanh-toan-ke-hoach-thanh-toan-de-nghi-4.png)
 
 * Sau khi "Xác nhận" thêm mới đề nghị thanh toán, phiếu sẽ hiển thị trong danh sách [mục Đề nghị của Kế toán](../ke-toan-thanh-toan/de-nghi.md).

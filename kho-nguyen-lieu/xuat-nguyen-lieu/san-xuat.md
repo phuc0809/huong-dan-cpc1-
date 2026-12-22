@@ -4,17 +4,13 @@ description: "Các nguyên liệu Đạt đủ điều kiện sau kiểm nghiệ
 
 # Sản xuất
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-san-xuat-1.png)
 
 ### **1. Phiếu chuẩn bị nguyên liệu**
 
 Sau khi "Đề nghị" được duyệt, cần "Chuẩn bị" danh sách các nguyên liệu cần có trước khi xuất nguyên liệu đưa vào sản xuất để ra thành phẩm.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-san-xuat-2.png)
 
 ### **2. Phiếu xuất nguyên liệu**
 
@@ -27,6 +23,4 @@ Sau khi có danh sách chuẩn bị, nhập số lượng nguyên liệu cần l
 
 Trong trường hợp bị hư hao và cần lấy thêm nguyên liệu, làm theo từng bước 1,2,3 trong ảnh.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-san-xuat-3.png)

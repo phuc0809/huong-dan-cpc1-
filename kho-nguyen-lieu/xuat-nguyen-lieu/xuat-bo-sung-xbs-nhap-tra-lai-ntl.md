@@ -8,9 +8,7 @@ description: "Xuất bổ sung khi RD/xưởng SX cần thêm nguyên liệu ph�
 
 Chọn mục **XBS-NTL** → Chọn **Thêm mới** để tạo mới phiếu XBS/NTL.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-xuat-bo-sung-xbs-nhap-tra-lai-ntl-1.png)
 
 Hệ thống hiển thị giao diện "Thêm mới phiếu XBS-NTL" → Nhập đầy đủ các thông tin cần thiết
 
@@ -21,6 +19,4 @@ Sau khi **Xác nhận**, hệ thống thông báo "Đã tạo phiếu thành cô
 
 ### **2. Chức năng các nút khác trong giao diện**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-xuat-bo-sung-xbs-nhap-tra-lai-ntl-2.png)

@@ -6,6 +6,4 @@ description: "Sau khi tạo phiếu kiểm kê ở mục trên, phiếu mới t�
 
 * Có thể **Xóa** hoặc **Xác nhận** để hoàn thành phiếu kiểm kê nguyên liệu.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-kiem-ke-noi-bo-danh-sach-1.png)

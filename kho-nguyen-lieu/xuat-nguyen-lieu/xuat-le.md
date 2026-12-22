@@ -6,9 +6,7 @@ description: "Xuất lẻ nguyên liệu là xuất một phần nhỏ nguyên l
 
 Các bước tạo phiếu như sau:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-xuat-le-1.png)
 
 * Có thể tạo cùng lúc nhiều phiếu xuất lẻ.
 * Có thể chỉnh sửa, xóa và in tem phiếu nếu cần.

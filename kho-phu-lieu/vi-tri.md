@@ -6,6 +6,4 @@ description: "Tổng hợp tất cả các vị trí trong kho phụ liệu. Có
 
 Giao diện và các bước thực hiện tương tự mục [Vị trí Kho nguyên liệu](../kho-nguyen-lieu/vi-tri.md).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-vi-tri-1.png)

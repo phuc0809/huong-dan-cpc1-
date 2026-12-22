@@ -4,6 +4,4 @@ description: "Danh sách tổng hợp thông tin các nguyên liệu có trong k
 
 # Danh mục nguyên liệu
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-danh-muc-nguyen-lieu-1.png)

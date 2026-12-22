@@ -11,12 +11,8 @@ Chọn mục **Xuất NL** → **Kiểm nghiệm** → Tạo phiếu xuất đ�
 * "Định mức lấy mẫu kiểm nghiệm" là mức tối thiểu cần lấy để kiểm nghiệm đạt được kết quả chính xác nhất.
 * Trong trường hợp nếu lượng xuất trên phiếu nhỏ hơn định mức là khi đã kiểm nghiệm xong nhưng vẫn còn dư một lượng NL thì cần phải tạo [Phiếu báo cáo hư hao](hu-hao.md).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-kiem-nghiem-1.png)
 
 ### **2. Các nút khác trong giao diện**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-kiem-nghiem-2.png)

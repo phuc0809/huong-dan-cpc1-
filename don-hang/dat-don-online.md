@@ -24,8 +24,6 @@ Các bước đặt và tìm kiếm đơn hàng trong mục này là tương t�
   (Lưu ý: nhập mã xong thì nhấn "Enter" để hệ thống tìm kiếm đơn hàng đó)
 * Kết quả sẽ hiển thị ra lịch sử xử lý đơn với thời gian chi tiết.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/don-hang-dat-don-online-1.png)
 
 ### **4. Doanh số bán hàng**

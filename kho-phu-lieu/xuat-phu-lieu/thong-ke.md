@@ -6,6 +6,4 @@ description: "Danh sách tổng hợp tất cả các phiếu xuất phụ liệ
 
 Giao diện và các bước thực hiện tương tự mục [Thống kê Xuất nguyên liệu](../../kho-nguyen-lieu/xuat-nguyen-lieu/thong-ke.md).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-phu-lieu-xuat-phu-lieu-thong-ke-1.png)

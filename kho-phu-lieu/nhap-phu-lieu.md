@@ -8,9 +8,7 @@ description: "Nhập phụ liệu vào kho từ các nguồn: Nguồn mua từ c
 
 Giao diện và các bước thực hiện tương tự [Mục 1 Nhập nguyên liệu](../kho-nguyen-lieu/nhap-nguyen-lieu.md).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-nhap-phu-lieu-1.png)
 
 ### **2. Chức năng các nút khác trong giao diện**
 
@@ -18,30 +16,20 @@ Nhìn chung, các nút ở mục này có nhiều điểm giống với các nú
 
 * Tạo phiếu kiểm phụ liệu
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-nhap-phu-lieu-2.png)
 
 * Kế thừa thông tin lô phụ liệu
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-nhap-phu-lieu-3.png)
 
 * Phiếu checklist giấy tờ
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-nhap-phu-lieu-4.png)
 
 * Phiếu kiểm tra xe
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-nhap-phu-lieu-5.png)
 
 * Xác nhận trạng thái và Phụ liệu cần retest
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-nhap-phu-lieu-6.png)

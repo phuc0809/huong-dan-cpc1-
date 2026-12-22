@@ -18,12 +18,8 @@ Tạo phiếu đề nghị đối với các đơn "Chờ duyệt":
 
 * Tạo phiếu đề nghị
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/don-hang-danh-sach-3.png)
 
 ### **2. Ghi chú dòng hàng**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/don-hang-danh-sach-4.png)

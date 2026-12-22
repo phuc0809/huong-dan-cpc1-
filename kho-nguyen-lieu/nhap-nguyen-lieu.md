@@ -8,16 +8,12 @@ description: "Nhập nguyên liệu vào kho từ các nguồn: Nguồn mua từ
 
 * Chọn mục **Nhập NL** → **Thêm lô** → Hiển thị giao diện phiếu nhập lô nguyên liệu.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-nhap-nguyen-lieu-1.png)
 
 * Điền các thông tin và chọn **Xác nhận** để tạo phiếu nhập kho cho lô nguyên liệu.
 * Thông tin cần điền của phiếu này nhìn chung có nhiều điểm giống với phiếu nhập hàng ở mục [Phiếu mua](phieu-mua.md), tuy nhiên có 1 vài điểm mới sau:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-nhap-nguyen-lieu-2.png)
 
 ### **2. Kiểm kho cận date**
 
@@ -25,12 +21,8 @@ description: "Nhập nguyên liệu vào kho từ các nguồn: Nguồn mua từ
 
 **Kiểm kho cận date** tổng hợp lại danh sách các nguyên liệu cận date "Đã lấy mẫu" và "Chưa lấy mẫu" kiểm nghiệm.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-nhap-nguyen-lieu-3.png)
 
 ### **3. Chức năng các nút khác trong giao diện**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-nhap-nguyen-lieu-4.png)

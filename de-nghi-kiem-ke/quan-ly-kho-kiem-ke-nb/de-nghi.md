@@ -6,16 +6,12 @@ description: "Hướng dẫn Thêm mới phiếu đề nghị kiểm kê."
 
 Các bước thực hiện tạo phiếu đề nghị:
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/de-nghi-kiem-ke-quan-ly-kho-kiem-ke-nb-de-nghi-1.png)
 
 * Chọn Quản lý kho → mục Kiểm kê NB → chọn Đề nghị.
 * Click nút "Tạo phiếu đề nghị" → Hệ thống hiển thị "Tạo phiếu đề nghị kiểm kê".
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/de-nghi-kiem-ke-quan-ly-kho-kiem-ke-nb-de-nghi-2.png)
 
 * Click "Chọn sản phẩm" → Hệ thống hiển thị danh sách hàng hóa
 * Chọn 1 hoặc nhiều sản phẩm và xác nhận thêm các sản phẩm đó vào DS tạo phiếu đề nghị kiểm kê

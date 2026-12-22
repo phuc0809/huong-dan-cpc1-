@@ -4,8 +4,6 @@ description: "Danh sách tổng hợp tất cả các phiếu xuất nguyên li�
 
 # Thống kê
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-xuat-nguyen-lieu-thong-ke-1.png)
 
 * Có thể chỉnh sửa, xóa và in tem phiếu nếu cần.

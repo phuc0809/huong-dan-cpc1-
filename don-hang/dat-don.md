@@ -13,9 +13,7 @@ description: "Hướng dẫn thực hiện đặt đơn và tìm kiếm đơn h�
 
 * Trong trường hợp muốn thêm người đại diện, ta click vào dấu + bên phải ô **Đại diện**, điền đầy đủ thông tin → **Xác nhận**.
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/don-hang-dat-don-2.png)
 
 * Sau khi chọn **Xác nhận** để đặt đơn, đơn hàng hiển thị trong danh sách các đơn hàng đã đặt là thành công.
 

@@ -4,6 +4,4 @@ description: "Mục này tổng hợp lại toàn bộ các phiếu checklist h�
 
 # Checklist
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-checklist-1.png)

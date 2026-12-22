@@ -6,6 +6,4 @@ description: "Sau khi nhập phụ liệu, cần phải lấy mẫu để kiểm
 
 Giao diện và các bước thực hiện tương tự mục [Kiểm nghiệm Xuất nguyên liệu](../../kho-nguyen-lieu/xuat-nguyen-lieu/kiem-nghiem.md).
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-phu-lieu-xuat-phu-lieu-kiem-nghiem-1.png)

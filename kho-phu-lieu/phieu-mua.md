@@ -4,8 +4,6 @@ description: "Phiếu mua phụ liệu được bộ phận kế toán tạo t�
 
 # Phiếu mua
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-phu-lieu-phieu-mua-1.png)
 
 Giao diện và các bước thực hiện tương tự mục [Phiếu mua Kho nguyên liệu](../kho-nguyen-lieu/phieu-mua.md).

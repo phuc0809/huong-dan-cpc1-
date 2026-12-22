@@ -6,18 +6,12 @@ description: "Kiểm số lượng tồn kho của nguyên liệu có 3 hình th
 
 ### 1. **Kiểm kho theo tem**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-kiem-kho-1.png)
 
 ### **2. Kiểm kho theo lô**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-kiem-kho-2.png)
 
 ### **3. Kiểm kho theo mã hàng**
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../.gitbook/assets/anh-cu/kho-nguyen-lieu-kiem-kho-3.png)

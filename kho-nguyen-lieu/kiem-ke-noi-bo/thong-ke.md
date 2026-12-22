@@ -4,6 +4,4 @@ description: "Mục này thống kê các nguyên liệu đã hoàn thành kiể
 
 # Thống kê
 
-{% hint style="info" %}
-Ảnh minh họa (chèn sau)
-{% endhint %}
+![](../../.gitbook/assets/anh-cu/kho-nguyen-lieu-kiem-ke-noi-bo-thong-ke-1.png)
