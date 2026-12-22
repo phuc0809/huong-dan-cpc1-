@@ -6,7 +6,7 @@ Tạo lệnh, **Bốc lô** nguyên phụ liệu, **Duyệt** và **Đẩy LSX**
 * Tìm kiếm, chọn khoảng ngày. Bấm **Lịch sử duyệt QA** để xem lịch sử thẩm định, **Xuất Excel** để tải danh sách, **Cột** để chọn cột hiển thị.
 * Cột Thao tác khác nhau theo trạng thái:
   * Lệnh **Mới tạo** / **Chỉnh sửa**: Sao chép, Sửa, In, Xem, Xóa.
-  * Lệnh **Đã duyệt**: Sao chép, ổ khóa vàng để mở khóa lệnh, In, Xem.
+  * Lệnh **Đã duyệt**: Sao chép, ổ khóa vàng để **Xin mở khóa lệnh**, mắt xích xanh để **Kết nối FAST**, In, Xem.
 * Dưới mã lệnh có link **Lệnh cân** và **Nhãn kiện** để mở lệnh cân và nhãn kiện của lệnh.
 * Bấm mũi tên đầu dòng để mở **Nguyên phụ liệu của lệnh**: nguyên phụ liệu, số lô, hạn dùng, số kiểm nghiệm, số lượng, ĐVT, trạng thái kiểm PL, ghi chú, đánh giá.
 
