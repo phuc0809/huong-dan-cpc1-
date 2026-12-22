@@ -17,5 +17,6 @@ description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên
 * [Phiếu kiểm nghiệm](phieu-kiem-nghiem.md): Upload và lưu trữ file Phiếu kiểm nghiệm (PKN) theo mã sản phẩm và số lô.
 * [Thông báo thay đổi](thong-bao-thay-doi.md)
 * [Lệnh sản xuất](lenh-san-xuat.md)
+* [Thông tin sản phẩm](thong-tin-san-pham/README.md): Khởi tạo, Data SP.
 * [Hồ sơ lô](ho-so-lo.md)
 * [Tạo nhãn kiện](tao-nhan-kien.md)

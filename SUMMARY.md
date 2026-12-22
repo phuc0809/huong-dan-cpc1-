@@ -125,6 +125,8 @@
   * [Phiếu kiểm nghiệm](qa/phieu-kiem-nghiem.md)
   * [Thông báo thay đổi](qa/thong-bao-thay-doi.md)
   * [Lệnh sản xuất](qa/lenh-san-xuat.md)
+  * [Thông tin sản phẩm](qa/thong-tin-san-pham/README.md)
+    * [Khởi tạo](qa/thong-tin-san-pham/khoi-tao.md)
   * [Hồ sơ lô](qa/ho-so-lo.md)
   * [Tạo nhãn kiện](qa/tao-nhan-kien.md)
 * [9. QC](qc/README.md)
