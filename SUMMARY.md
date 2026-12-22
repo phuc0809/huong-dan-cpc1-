@@ -190,7 +190,7 @@
 * [11. Kế hoạch](ke-hoach/README.md)
   * [Mua hàng & Chứng từ nhập](ke-hoach/mua-hang/README.md)
     * [Đơn hàng mua (NL / HC / PL)](ke-hoach/mua-hang/don-hang-mua-nl-hc-pl.md)
-    * [Phiếu mua & Thông tin test kiện](ke-hoach/mua-hang/phieu-mua-thong-tin-test-kien.md)
+    * [Phiếu mua](ke-hoach/mua-hang/phieu-mua.md)
     * [Xác nhận chứng từ](ke-hoach/mua-hang/xac-nhan-chung-tu.md)
   * [Kế hoạch sản xuất](ke-hoach/san-xuat/README.md)
     * [Thông tin sản phẩm](ke-hoach/san-xuat/thong-tin-san-pham.md)
