@@ -6,4 +6,5 @@ description: "Kiểm tra thành phẩm và phát hành phiếu kiểm nghiệm."
 
 * [Danh mục TP](danh-muc-tp.md)
 * [Mẫu BTP](mau-btp.md)
-* [PKN thành phẩm](pkn-thanh-pham.md)
+* [Phiếu kiểm nghiệm](phieu-kiem-nghiem.md)
+* [TP chờ xử lý](tp-cho-xu-ly.md)
