@@ -2,8 +2,8 @@
 description: "Đề xuất tìm nguồn, chốt nguồn và test mẫu nguyên liệu nghiên cứu."
 ---
 
-# Nguyên liệu nghiên cứu (NLNC)
+# Nguyên liệu NC
 
-* [Order NLNC](order-nlnc.md)
+* [Order](order-nlnc.md)
 * [Chốt nguồn](chot-nguon.md)
 * [Gửi & test mẫu](gui-test-mau.md)
