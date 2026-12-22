@@ -20,7 +20,7 @@ Các mục xếp theo thứ tự trên menu phần mềm.
 * [ĐCT-ĐCG](dct-dcg/README.md)
 * [Thông báo](nha-cung-cap/thong-bao.md)
 * [Thông tin sản phẩm](thong-tin-san-pham/README.md)
-* [COA / MOA](nha-cung-cap/coa-moa.md)
+* [COA](nha-cung-cap/coa.md)
 * [Đánh giá NCC](nha-cung-cap/danh-gia-ncc/README.md)
 * [Kế hoạch sản xuất](san-xuat/README.md)
 * [Thanh toán](nha-cung-cap/thanh-toan.md)
