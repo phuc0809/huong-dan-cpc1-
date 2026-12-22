@@ -6,4 +6,4 @@ description: "Đơn hàng mua, phiếu mua và xác nhận chứng từ."
 
 * [Đơn hàng mua](don-hang-mua/README.md)
 * [Phiếu mua](phieu-mua.md)
-* [Xác nhận chứng từ](xac-nhan-chung-tu.md)
+* [Xác nhận chứng từ](xac-nhan-chung-tu/README.md)
