@@ -11,3 +11,4 @@ description: "Các màn hình QA quản lý nguyên liệu: Lấy mẫu, Thay th
 * [Danh mục NL](danh-muc-nl.md)
 * [ĐKBQ-CQ](dkbq-cq.md)
 * [Lấy mẫu định tính](lay-mau-dinh-tinh.md)
+* [Mẫu KN](mau-kn.md)

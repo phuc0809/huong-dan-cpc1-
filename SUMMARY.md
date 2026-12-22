@@ -108,6 +108,7 @@
     * [Danh mục NL](qa/nguyen-lieu/danh-muc-nl.md)
     * [ĐKBQ-CQ](qa/nguyen-lieu/dkbq-cq.md)
     * [Lấy mẫu định tính](qa/nguyen-lieu/lay-mau-dinh-tinh.md)
+    * [Mẫu KN](qa/nguyen-lieu/mau-kn.md)
   * [Check phụ liệu](qa/check-phu-lieu.md)
   * [Số đăng ký](qa/so-dang-ky.md)
   * [Phụ liệu](qa/phu-lieu.md)

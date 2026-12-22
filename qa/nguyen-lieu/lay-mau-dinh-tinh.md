@@ -2,7 +2,7 @@
 
 * Chọn **QA** → **Nguyên liệu** → **Lấy mẫu định tính** để xem danh sách phiếu lấy mẫu định tính: ngày tạo, người thực hiện, trạng thái, số K, mã lệnh, mã tem, nguyên liệu, lô NL, lượng lấy mẫu, tình trạng bao gói, nơi lấy mẫu, yêu cầu KN, ĐKBQ.
 * Tìm theo nguyên liệu, lọc theo **Trạng thái**, **Số K**, **Mã lệnh**, chọn khoảng ngày và **Xuất Excel** nếu cần.
-* Ở cột Thao tác: biểu tượng bút để sửa, máy in để **In tem mẫu / nhãn dán**, thùng rác để xóa.
+* Ở cột Thao tác: biểu tượng bút để sửa, máy in để **In phiếu**, thùng rác để xóa.
 
 ![Danh sách lấy mẫu định tính](../../.gitbook/assets/qa-lay-mau-dinh-tinh/1-danh-sach.png)
 
