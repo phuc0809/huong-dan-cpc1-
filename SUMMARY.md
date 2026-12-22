@@ -133,7 +133,7 @@
   * [Kho NL](qc/kho-nl/README.md)
     * [Đánh giá ban đầu](qc/kho-nl/danh-gia-ban-dau.md)
     * [Danh mục NL](qc/kho-nl/danh-muc-nl.md)
-    * [Lấy mẫu kiểm nghiệm](qc/kho-nl/lay-mau-kiem-nghiem.md)
+    * [Lấy mẫu NL](qc/kho-nl/lay-mau-kiem-nghiem.md)
     * [Mẫu kiểm nghiệm](qc/kho-nl/mau-kiem-nghiem.md)
     * [Định tính](qc/kho-nl/dinh-tinh.md)
     * [Cảnh báo](qc/kho-nl/canh-bao.md)
