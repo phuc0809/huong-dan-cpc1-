@@ -4,9 +4,22 @@ description: "Điều phối mua hàng, kế hoạch sản xuất, xuất vật 
 
 # 11. Kế hoạch
 
-* [Mua hàng & Chứng từ nhập](mua-hang/README.md): Đơn hàng mua, phiếu mua và xác nhận chứng từ.
-* [Danh mục hàng](danh-muc-hang/README.md): Nguyên liệu, Phụ liệu, Hóa chất, Thành phẩm, Thiết bị.
-* [Thông tin sản phẩm](thong-tin-san-pham/README.md): Khởi tạo và Data SP.
-* [Kế hoạch sản xuất](san-xuat/README.md): Lệnh sản xuất và định mức sản phẩm.
-* [Xuất vật tư & Điều chỉnh](xuat-vat-tu/README.md): Phiếu xuất, Xuất SX PL, XBS-NTL, Xuất mẫu KN, ĐCT-ĐCG, NL/PL thay thế.
-* [Đánh giá NCC & Hồ sơ](nha-cung-cap/README.md): Đánh giá nhà cung cấp, kiểm phụ liệu, ĐKBQ-CQ, thông báo, COA/MOA.
+Các mục xếp theo thứ tự trên menu phần mềm.
+
+* [Phiếu mua](mua-hang/phieu-mua.md)
+* [Phiếu xuất](xuat-vat-tu/phieu-xuat.md)
+* [Đơn hàng mua](mua-hang/don-hang-mua/README.md)
+* [Xác nhận chứng từ](mua-hang/xac-nhan-chung-tu/README.md)
+* [Danh mục hàng](danh-muc-hang/README.md)
+* [Kiểm phụ liệu & Checklist](nha-cung-cap/kiem-phu-lieu-checklist.md)
+* [NL / PL thay thế](xuat-vat-tu/nl-pl-thay-the.md)
+* [Xuất SX PL](xuat-vat-tu/xuat-sx-pl.md)
+* [XBS-NTL (NL / PL)](xuat-vat-tu/xbs-ntl-nl-pl.md)
+* [Xuất mẫu KN (NL / PL)](xuat-vat-tu/xuat-mau-kn-nl-pl.md)
+* [ĐCT-ĐCG (NL / PL)](xuat-vat-tu/dct-dcg-nl-pl.md)
+* [Thông báo](nha-cung-cap/thong-bao.md)
+* [Thông tin sản phẩm](thong-tin-san-pham/README.md)
+* [COA / MOA](nha-cung-cap/coa-moa.md)
+* [Đánh giá NCC](nha-cung-cap/danh-gia-ncc/README.md)
+* [Kế hoạch sản xuất](san-xuat/README.md)
+* [Thanh toán](nha-cung-cap/thanh-toan.md)
