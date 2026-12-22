@@ -10,6 +10,7 @@ description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên
 * [Báo cáo nhập TP](bao-cao-nhap-tp.md)
 * [TP chờ xử lý](tp-cho-xu-ly.md)
 * [Checklist xuất xưởng](checklist-xuat-xuong.md)
+* [Trả hồ sơ](tra-ho-so.md)
 * [Số đăng ký](so-dang-ky.md)
 * [Sản phẩm](san-pham.md)
 * [QĐPL Sản phẩm](qdpl-san-pham.md)
