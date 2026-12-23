@@ -303,6 +303,11 @@
     * [Danh sách](kho-chi-nhanh/xuat-kho/danh-sach.md)
   * [Đóng hàng lạnh](kho-chi-nhanh/dong-hang-lanh.md)
   * [Đơn logistic](kho-chi-nhanh/don-logistic.md)
+  * [ViettelPost](kho-chi-nhanh/viettelpost/README.md)
+    * [Tạo đơn hàng](kho-chi-nhanh/viettelpost/tao-don-hang.md)
+    * [Danh sách](kho-chi-nhanh/viettelpost/danh-sach.md)
+    * [Bảng kê](kho-chi-nhanh/viettelpost/bang-ke.md)
+    * [Giao hàng](kho-chi-nhanh/viettelpost/giao-hang.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
