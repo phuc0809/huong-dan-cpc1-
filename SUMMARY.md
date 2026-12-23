@@ -315,6 +315,7 @@
   * [Vị trí](kho-chi-nhanh/vi-tri.md)
   * [Kiểm kê NB](kho-chi-nhanh/kiem-ke-nb/README.md)
     * [Đề nghị](kho-chi-nhanh/kiem-ke-nb/de-nghi.md)
+    * [Thống kê](kho-chi-nhanh/kiem-ke-nb/thong-ke.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
