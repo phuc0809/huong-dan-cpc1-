@@ -312,6 +312,7 @@
   * [SPX Express](kho-chi-nhanh/spx-express.md)
   * [Kiểm kho](kho-chi-nhanh/kiem-kho.md)
   * [Thống kê](kho-chi-nhanh/thong-ke.md)
+  * [Vị trí](kho-chi-nhanh/vi-tri.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 

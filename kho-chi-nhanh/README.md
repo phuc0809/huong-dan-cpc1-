@@ -16,3 +16,4 @@ Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ
 * [SPX Express](spx-express.md): Giống ViettelPost, không có Bảng kê.
 * [Kiểm kho](kiem-kho.md): Kiểm tồn theo tem, lô, mã hàng.
 * [Thống kê](thong-ke.md): Lượng nhập, xuất, tồn theo lô.
+* [Vị trí](vi-tri.md): Vị trí kho, điều chuyển, lịch sử chuyển.
