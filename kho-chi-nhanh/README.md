@@ -17,3 +17,4 @@ Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ
 * [Kiểm kho](kiem-kho.md): Kiểm tồn theo tem, lô, mã hàng.
 * [Thống kê](thong-ke.md): Lượng nhập, xuất, tồn theo lô.
 * [Vị trí](vi-tri.md): Vị trí kho, điều chuyển, lịch sử chuyển.
+* [Kiểm kê NB](kiem-ke-nb/README.md): Đề nghị, tạo phiếu, danh sách, thống kê kiểm kê nội bộ.

@@ -313,6 +313,8 @@
   * [Kiểm kho](kho-chi-nhanh/kiem-kho.md)
   * [Thống kê](kho-chi-nhanh/thong-ke.md)
   * [Vị trí](kho-chi-nhanh/vi-tri.md)
+  * [Kiểm kê NB](kho-chi-nhanh/kiem-ke-nb/README.md)
+    * [Đề nghị](kho-chi-nhanh/kiem-ke-nb/de-nghi.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
