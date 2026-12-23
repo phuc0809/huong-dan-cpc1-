@@ -2,7 +2,7 @@
 description: "Nhập lô hóa chất vào kho và in tem QR."
 ---
 
-# Nhập hóa chất
+# Nhập HC
 
 * Chọn **Kho hóa chất** → **Nhập** → **Thêm mới** (hoặc tạo nhanh từ Phiếu mua).
 * Nhập thông tin lô, NSX, hạn dùng, gắn vị trí kệ.
