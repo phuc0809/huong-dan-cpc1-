@@ -15,3 +15,4 @@ Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ
 * [ViettelPost-U](viettelpost-u.md): Giống nhóm ViettelPost.
 * [SPX Express](spx-express.md): Giống ViettelPost, không có Bảng kê.
 * [Kiểm kho](kiem-kho.md): Kiểm tồn theo tem, lô, mã hàng.
+* [Thống kê](thong-ke.md): Lượng nhập, xuất, tồn theo lô.

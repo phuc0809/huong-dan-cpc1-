@@ -311,6 +311,7 @@
   * [ViettelPost-U](kho-chi-nhanh/viettelpost-u.md)
   * [SPX Express](kho-chi-nhanh/spx-express.md)
   * [Kiểm kho](kho-chi-nhanh/kiem-kho.md)
+  * [Thống kê](kho-chi-nhanh/thong-ke.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
