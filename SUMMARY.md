@@ -299,6 +299,9 @@
     * [Đơn xuất](kho-chi-nhanh/xuat-kho/don-xuat.md)
     * [Đơn điều](kho-chi-nhanh/xuat-kho/don-dieu.md)
     * [Đóng kiện](kho-chi-nhanh/xuat-kho/dong-kien.md)
+    * [Xuất lẻ](kho-chi-nhanh/xuat-kho/xuat-le.md)
+    * [Danh sách](kho-chi-nhanh/xuat-kho/danh-sach.md)
+  * [Đóng hàng lạnh](kho-chi-nhanh/dong-hang-lanh.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
