@@ -292,6 +292,9 @@
   * [Quản lý nhóm](quan-ly-nhom-truy-xuat/quan-ly-nhom.md)
   * [Truy xuất nguồn gốc](quan-ly-nhom-truy-xuat/truy-xuat-nguon-goc.md)
 * [21. Đào tạo](dao-tao.md)
+* [22. Kho chi nhánh](kho-chi-nhanh/README.md)
+  * [Nhập kho](kho-chi-nhanh/nhap-kho.md)
+  * [Nhập trả lại](kho-chi-nhanh/nhap-tra-lai.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 

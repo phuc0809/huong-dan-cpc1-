@@ -1,0 +1,10 @@
+---
+description: "Kho chi nhánh: nhập, xuất, kiểm kho, vận chuyển tại các chi nhánh Hà Nội, Đà Nẵng, Hồ Chí Minh, Cần Thơ, Khánh Hòa."
+---
+
+# 22. Kho chi nhánh
+
+Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ**, **Khánh Hòa** có màn hình và thao tác giống nhau. Ảnh minh họa chụp ở **Hà Nội**; ở chi nhánh khác, chọn **Kho chi nhánh** → tên chi nhánh → mục tương ứng.
+
+* [Nhập kho](nhap-kho.md): Nhập hàng vào kho chi nhánh từ kho, CN/VP, FAST hoặc kho DTP.
+* [Nhập trả lại](nhap-tra-lai.md): Nhập hàng khách trả lại.
