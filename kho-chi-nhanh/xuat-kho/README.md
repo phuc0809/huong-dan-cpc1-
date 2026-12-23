@@ -1,0 +1,9 @@
+---
+description: "Xuất kho chi nhánh: bốc hàng (đơn xuất, đơn điều), đóng kiện, xuất lẻ, danh sách."
+---
+
+# Xuất kho
+
+* **Bốc hàng**
+  * [Đơn xuất](don-xuat.md): Bốc hàng cho đơn xuất bán.
+  * [Đơn điều](don-dieu.md): Bốc hàng cho đơn điều chuyển.

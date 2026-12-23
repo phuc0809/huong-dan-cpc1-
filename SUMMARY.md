@@ -295,6 +295,9 @@
 * [22. Kho chi nhánh](kho-chi-nhanh/README.md)
   * [Nhập kho](kho-chi-nhanh/nhap-kho.md)
   * [Nhập trả lại](kho-chi-nhanh/nhap-tra-lai.md)
+  * [Xuất kho](kho-chi-nhanh/xuat-kho/README.md)
+    * [Đơn xuất](kho-chi-nhanh/xuat-kho/don-xuat.md)
+    * [Đơn điều](kho-chi-nhanh/xuat-kho/don-dieu.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 

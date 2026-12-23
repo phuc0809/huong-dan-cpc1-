@@ -8,3 +8,4 @@ Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ
 
 * [Nhập kho](nhap-kho.md): Nhập hàng vào kho chi nhánh từ kho, CN/VP, FAST hoặc kho DTP.
 * [Nhập trả lại](nhap-tra-lai.md): Nhập hàng khách trả lại.
+* [Xuất kho](xuat-kho/README.md): Bốc hàng (Đơn xuất, Đơn điều), đóng kiện, xuất lẻ.
