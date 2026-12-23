@@ -14,3 +14,4 @@ Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ
 * [ViettelPost](viettelpost/README.md): Tạo đơn, danh sách, bảng kê, giao hàng ViettelPost.
 * [ViettelPost-U](viettelpost-u.md): Giống nhóm ViettelPost.
 * [SPX Express](spx-express.md): Giống ViettelPost, không có Bảng kê.
+* [Kiểm kho](kiem-kho.md): Kiểm tồn theo tem, lô, mã hàng.
