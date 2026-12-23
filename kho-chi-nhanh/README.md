@@ -10,3 +10,4 @@ Các chi nhánh **Hà Nội**, **Đà Nẵng**, **Hồ Chí Minh**, **Cần Thơ
 * [Nhập trả lại](nhap-tra-lai.md): Nhập hàng khách trả lại.
 * [Xuất kho](xuat-kho/README.md): Bốc hàng (Đơn xuất, Đơn điều), đóng kiện, xuất lẻ.
 * [Đóng hàng lạnh](dong-hang-lanh.md): Kiểm tra và đóng gói kiện hàng lạnh.
+* [Đơn logistic](don-logistic.md): Tạo danh sách kiện chuyển logistics.

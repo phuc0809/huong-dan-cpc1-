@@ -302,6 +302,7 @@
     * [Xuất lẻ](kho-chi-nhanh/xuat-kho/xuat-le.md)
     * [Danh sách](kho-chi-nhanh/xuat-kho/danh-sach.md)
   * [Đóng hàng lạnh](kho-chi-nhanh/dong-hang-lanh.md)
+  * [Đơn logistic](kho-chi-nhanh/don-logistic.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
