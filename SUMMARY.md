@@ -298,6 +298,7 @@
   * [Xuất kho](kho-chi-nhanh/xuat-kho/README.md)
     * [Đơn xuất](kho-chi-nhanh/xuat-kho/don-xuat.md)
     * [Đơn điều](kho-chi-nhanh/xuat-kho/don-dieu.md)
+    * [Đóng kiện](kho-chi-nhanh/xuat-kho/dong-kien.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
