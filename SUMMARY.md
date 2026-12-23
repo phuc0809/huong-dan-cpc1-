@@ -308,6 +308,7 @@
     * [Danh sách](kho-chi-nhanh/viettelpost/danh-sach.md)
     * [Bảng kê](kho-chi-nhanh/viettelpost/bang-ke.md)
     * [Giao hàng](kho-chi-nhanh/viettelpost/giao-hang.md)
+  * [ViettelPost-U](kho-chi-nhanh/viettelpost-u.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
