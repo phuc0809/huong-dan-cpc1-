@@ -309,6 +309,7 @@
     * [Bảng kê](kho-chi-nhanh/viettelpost/bang-ke.md)
     * [Giao hàng](kho-chi-nhanh/viettelpost/giao-hang.md)
   * [ViettelPost-U](kho-chi-nhanh/viettelpost-u.md)
+  * [SPX Express](kho-chi-nhanh/spx-express.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
