@@ -253,6 +253,7 @@
   * [Cài đặt](san-xuat/cai-dat.md)
 * [15. Báo cáo ca](bao-cao-ca/README.md)
   * [Cá nhân](bao-cao-ca/ca-nhan.md)
+  * [Nhập TP](bao-cao-ca/nhap-tp.md)
   * [Quản lí](bao-cao-ca/quan-li/README.md)
     * [Danh sách](bao-cao-ca/quan-li/danh-sach.md)
     * [Báo cáo nhân công](bao-cao-ca/quan-li/bao-cao-nhan-cong.md)
