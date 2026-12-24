@@ -256,7 +256,7 @@
   * [Nhập TP](bao-cao-ca/nhap-tp.md)
   * [Quản lí](bao-cao-ca/quan-li/README.md)
     * [Danh sách](bao-cao-ca/quan-li/danh-sach.md)
-    * [Báo cáo nhân công](bao-cao-ca/quan-li/bao-cao-nhan-cong.md)
+    * [Báo cáo](bao-cao-ca/quan-li/bao-cao-nhan-cong.md)
     * [Cài đặt](bao-cao-ca/quan-li/cai-dat.md)
 * [16. Chấm công](cham-cong/README.md)
   * [Call](cham-cong/call/README.md)
