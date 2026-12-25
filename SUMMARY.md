@@ -322,6 +322,7 @@
   * [Nhập kho](vat-tu-tieu-hao/nhap-kho.md)
   * [Xuất kho](vat-tu-tieu-hao/xuat-kho.md)
   * [Kiểm kho](vat-tu-tieu-hao/kiem-kho.md)
+  * [Vị trí](vat-tu-tieu-hao/vi-tri.md)
   * [Danh mục](vat-tu-tieu-hao/danh-muc.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
