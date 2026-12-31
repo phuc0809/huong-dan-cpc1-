@@ -212,7 +212,7 @@
     * [Phụ liệu](ke-hoach/danh-muc-hang/phu-lieu.md)
     * [Hóa chất](ke-hoach/danh-muc-hang/hoa-chat.md)
     * [Thành phẩm](ke-hoach/danh-muc-hang/thanh-pham.md)
-    * [Thiết bị](ke-hoach/danh-muc-hang/thiet-bi.md)
+    * [Quà tặng](ke-hoach/danh-muc-hang/qua-tang.md)
   * [NL thay thế](ke-hoach/thay-the/nl-thay-the.md)
   * [NL thay thế 2](ke-hoach/thay-the/nl-thay-the-2.md)
   * [PL thay thế](ke-hoach/thay-the/pl-thay-the.md)
