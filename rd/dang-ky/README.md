@@ -12,9 +12,6 @@ description: "Nghiệp vụ đăng ký thuốc: Order, TTNL, HPHLS, DMF, Data NL
 Các trang:
 
 * [Order](order.md)
-* [Order TTNL](order-ttnl.md)
-* [Order HPHLS](order-hphls.md)
 * [Order DMF](order-dmf.md)
 * [Data NL](data-nl.md)
 * [Sản phẩm ĐK](san-pham-dk/README.md): [Order](san-pham-dk/order.md), [Danh mục](san-pham-dk/danh-muc.md)
-* [Rà soát](ra-soat.md)
