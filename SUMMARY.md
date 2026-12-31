@@ -64,6 +64,7 @@
     * [Đóng kiện](kho-thanh-pham/xuat-thanh-pham/dong-kien.md)
     * [Xuất hàng](kho-thanh-pham/xuat-thanh-pham/xuat-hang.md)
     * [Sản xuất](kho-thanh-pham/xuat-thanh-pham/san-xuat.md)
+    * [Ra lẻ TP](kho-thanh-pham/xuat-thanh-pham/ra-le-tp.md)
     * [Danh sách](kho-thanh-pham/xuat-thanh-pham/danh-sach.md)
     * [Báo cáo](kho-thanh-pham/xuat-thanh-pham/bao-cao/README.md)
       * [Kiểm tra xe](kho-thanh-pham/xuat-thanh-pham/bao-cao/kiem-tra-xe.md)
