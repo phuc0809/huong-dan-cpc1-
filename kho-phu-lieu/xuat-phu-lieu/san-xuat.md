@@ -12,7 +12,7 @@ Xuất phụ liệu cho xưởng theo Lệnh sản xuất.
 ### 1. Chuẩn bị phụ liệu
 
 * Chọn mục **Xuất PL** → **Sản xuất**, tìm Lệnh sản xuất cần xuất.
-* Bấm nút vàng để mở **Phiếu chuẩn bị PL**: xem danh sách phụ liệu thiếu, tích chọn phụ liệu, bấm **Xác nhận**. Có thể in phiếu.
+* Bấm nút vàng để mở **Phiếu chuẩn bị PL**: xem danh sách phụ liệu thiếu, tích chọn phụ liệu, bấm **Xác nhận**. Nút xanh lá là **Danh sách PKN**, nút bên cạnh để in phiếu.
 
 ![Phiếu chuẩn bị PL](../../.gitbook/assets/kpl-xuat-sx/2-chuan-bi.png)
 
