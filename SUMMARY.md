@@ -56,7 +56,7 @@
   * [Vị trí](kho-phu-lieu/vi-tri.md)
   * [Định vị hàng hóa](kho-phu-lieu/dinh-vi-hang-hoa.md)
 * [4. Kho thành phẩm](kho-thanh-pham/README.md)
-  * [Nhập thành phẩm](kho-thanh-pham/nhap-thanh-pham.md)
+  * [Nhập TP](kho-thanh-pham/nhap-thanh-pham.md)
   * [Nhập trả lại thành phẩm](kho-thanh-pham/nhap-tra-lai-thanh-pham.md)
   * [Xuất thành phẩm](kho-thanh-pham/xuat-thanh-pham/README.md)
     * [Bốc hàng](kho-thanh-pham/xuat-thanh-pham/boc-hang.md)

@@ -1,6 +1,6 @@
 # 4. Kho thành phẩm
 
-* [Nhập thành phẩm](nhap-thanh-pham.md)
+* [Nhập TP](nhap-thanh-pham.md)
 * [Nhập trả lại thành phẩm](nhap-tra-lai-thanh-pham.md)
 * [Xuất thành phẩm](xuat-thanh-pham/README.md)
 * [Thống kê](thong-ke.md)

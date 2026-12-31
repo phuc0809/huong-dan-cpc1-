@@ -1,8 +1,10 @@
-# Nhập thành phẩm
+# Nhập TP
 
 Quản lý phiếu nhập kho thành phẩm từ 3 nguồn: Sản xuất có số nhảy, Sản xuất không số nhảy và Phiếu mua.
 
 ### 1. Tạo phiếu nhập thành phẩm
+
+![Thêm mới phiếu nhập thành phẩm](../.gitbook/assets/ktp-nhap-tp/2-them-moi.png)
 
 * Chọn mục **Nhập TP** → **Thêm mới**.
 * Chọn **Nguồn nhập** và **Kho**:\
@@ -14,10 +16,18 @@ Quản lý phiếu nhập kho thành phẩm từ 3 nguồn: Sản xuất có s�
 
 ### 2. Thao tác trên phiếu nhập
 
-* Mở rộng dòng phiếu để **Thêm / Sửa / Xóa tem**. Tem đã xuất thì không sửa, xóa được.
+![Danh sách phiếu nhập TP](../.gitbook/assets/ktp-nhap-tp/1-danh-sach.png)
+
+* Ở cột **Thao tác** của phiếu: **Sửa**, **Chuyển vị trí**, **Checklist hàng hóa**, **Xóa**.
+* Mở rộng dòng phiếu để xem **Danh sách tem**: **Thêm tem**, **Sửa tem**, **Xóa tem**; tích xanh để **Duyệt** tem, X đỏ để đánh dấu **Hàng lỗi**. Tem đã xuất thì không sửa, xóa được.
 * **Chuyển vị trí cả lô**: chọn vị trí mới và ghi chú.
+
+![Chuyển vị trí](../.gitbook/assets/ktp-nhap-tp/3-chuyen-vi-tri.png)
+
 * **Xác nhận nhập kho**: chuyển phiếu và toàn bộ tem sang trạng thái Đã nhập kho.
 * **Checklist hàng hóa**: tick đủ 7 chứng từ (Biên bản giao hàng, Phiếu xuất kho, Hóa đơn, COA, Mẫu giải màu, Phiếu công nợ, Chứng từ khác), nhập Kết luận và **Xác nhận**.
+
+![Checklist hàng hóa](../.gitbook/assets/ktp-nhap-tp/4-checklist.png)
 
 ### 3. Tra cứu
 
