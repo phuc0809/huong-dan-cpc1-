@@ -1,5 +1,5 @@
 ---
-description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên phụ liệu, lấy mẫu kiểm nghiệm đến hồ sơ lô và nhãn kiện thành phẩm."
+description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên phụ liệu, lấy mẫu kiểm nghiệm đến thành phẩm."
 ---
 
 # 8. QA
@@ -13,10 +13,7 @@ description: "Kiểm soát chất lượng xuyên suốt từ nhập kho nguyên
 * [Trả hồ sơ](tra-ho-so.md)
 * [Số đăng ký](so-dang-ky.md)
 * [Sản phẩm](san-pham.md)
-* [QĐPL Sản phẩm](qdpl-san-pham.md)
 * [Phiếu kiểm nghiệm](phieu-kiem-nghiem.md): Upload và lưu trữ file Phiếu kiểm nghiệm (PKN) theo mã sản phẩm và số lô.
 * [Thông báo thay đổi](thong-bao-thay-doi.md)
 * [Lệnh sản xuất](lenh-san-xuat.md)
 * [Thông tin sản phẩm](thong-tin-san-pham/README.md): Khởi tạo.
-* [Hồ sơ lô](ho-so-lo.md)
-* [Tạo nhãn kiện](tao-nhan-kien.md)
