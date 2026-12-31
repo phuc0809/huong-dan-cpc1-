@@ -7,6 +7,7 @@
 * [Danh mục TP](danh-muc-tp.md)
 * [Thống kê](thong-ke.md)
 * [Kiểm kho](kiem-kho.md)
+* [Kiểm kho BTP](kiem-kho-btp.md)
 * [Vị trí](vi-tri.md)
 * [Pallet](pallet.md)
 * [Định vị hàng hóa](dinh-vi-hang-hoa.md)

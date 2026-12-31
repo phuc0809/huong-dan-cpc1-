@@ -73,6 +73,7 @@
   * [Danh mục TP](kho-thanh-pham/danh-muc-tp.md)
   * [Thống kê](kho-thanh-pham/thong-ke.md)
   * [Kiểm kho](kho-thanh-pham/kiem-kho.md)
+  * [Kiểm kho BTP](kho-thanh-pham/kiem-kho-btp.md)
   * [Vị trí](kho-thanh-pham/vi-tri.md)
   * [Pallet](kho-thanh-pham/pallet.md)
   * [Định vị hàng hóa](kho-thanh-pham/dinh-vi-hang-hoa.md)
