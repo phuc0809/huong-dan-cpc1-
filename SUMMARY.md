@@ -24,6 +24,7 @@
   * [Danh mục nguyên liệu](kho-nguyen-lieu/danh-muc-nguyen-lieu.md)
   * [Kiểm kho](kho-nguyen-lieu/kiem-kho.md)
   * [Kiểm kê nội bộ](kho-nguyen-lieu/kiem-ke-noi-bo/README.md)
+    * [Đề nghị](kho-nguyen-lieu/kiem-ke-noi-bo/de-nghi.md)
     * [Tạo phiếu](kho-nguyen-lieu/kiem-ke-noi-bo/tao-phieu.md)
     * [Danh sách](kho-nguyen-lieu/kiem-ke-noi-bo/danh-sach.md)
     * [Thống kê](kho-nguyen-lieu/kiem-ke-noi-bo/thong-ke.md)
