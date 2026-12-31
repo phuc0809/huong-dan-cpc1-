@@ -256,6 +256,7 @@
   * [Lĩnh TP](san-xuat/linh-tp.md)
   * [Trả hồ sơ](san-xuat/tra-ho-so.md)
   * [Pallet](san-xuat/pallet.md)
+  * [Nhãn Pallet](san-xuat/nhan-pallet.md)
   * [Mã thùng TP](san-xuat/ma-thung-tp.md)
   * [In nhãn kiện](san-xuat/in-nhan-kien.md)
   * [Cài đặt](san-xuat/cai-dat.md)
