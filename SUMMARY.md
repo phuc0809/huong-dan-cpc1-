@@ -273,7 +273,6 @@
     * [Lệnh sản xuất](bao-cao-ca/quan-li/lenh-san-xuat.md)
 * [16. Hành chính](hanh-chinh/README.md)
   * [Quy định](hanh-chinh/quy-dinh.md)
-  * [Báo lỗi](hanh-chinh/bao-loi.md)
 * [17. KPI-OKR](kpi-okr/README.md)
   * [Yêu cầu](kpi-okr/yeu-cau.md)
   * [Công việc](kpi-okr/cong-viec/README.md)
