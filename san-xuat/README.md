@@ -13,5 +13,6 @@ description: "Các nghiệp vụ tại xưởng: lĩnh nguyên phụ liệu, ki�
 * [Pallet](pallet.md)
 * [Nhãn Pallet](nhan-pallet.md)
 * [Mã thùng TP](ma-thung-tp.md)
+* [Báo cáo](bao-cao/README.md)
 * [In nhãn kiện](in-nhan-kien.md)
 * [Cài đặt](cai-dat.md)
