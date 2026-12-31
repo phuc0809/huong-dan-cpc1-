@@ -4,7 +4,7 @@ Xuất thành phẩm phục vụ lệnh sản xuất hoặc đóng gói lại.
 
 ![Danh sách phiếu xuất sản xuất](../../.gitbook/assets/ktp-san-xuat/1-danh-sach.png)
 
-* Chọn mục **Xuất TP** → **Sản xuất**, bấm nút vàng **Cập nhật** để lấy phiếu mới từ FAST. Tìm theo số CT, lọc trạng thái, chọn khoảng ngày, **Xuất Excel**, **Cột** để ẩn/hiện cột.
+* Chọn mục **Xuất TP** → **Sản xuất**, bấm nút vàng **Cập nhật** để cập nhật dữ liệu. Tìm theo số CT, lọc trạng thái, chọn khoảng ngày, **Xuất Excel**, **Cột** để ẩn/hiện cột.
 * Mở rộng dòng để xem hàng cần xuất và tem đã xuất (Tồn sổ sách, Lượng xuất, Lượng lấy, Lượng trả, Lượng sử dụng).
 * Bấm nút mũi tên kép (**Xuất**) ở cột **Thao tác** để mở hộp **Xuất sản xuất thành phẩm**.
 

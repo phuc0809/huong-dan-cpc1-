@@ -5,6 +5,9 @@ description: "Đóng hàng lạnh: kiểm tra khối lượng đá, nhiệt đ�
 # Đóng hàng lạnh
 
 * Chọn **Kho chi nhánh** → chi nhánh → **Đóng hàng lạnh**. Danh sách có ô tìm kiếm, chọn khoảng ngày, **Xuất Excel** và **Cột**.
+![Danh sách đóng hàng lạnh (ảnh chụp ở Kho thành phẩm)](../.gitbook/assets/ktp-dong-hang-lanh/1-danh-sach.png)
+
+* Ảnh danh sách trên chụp ở mục **Kho thành phẩm**, màn hình Kho chi nhánh tương tự.
 * Bấm **Thêm mới** để mở hộp **Thêm mới đóng hàng lạnh**.
 
 ## Thông tin đơn hàng, khối lượng, nội dung kiểm tra

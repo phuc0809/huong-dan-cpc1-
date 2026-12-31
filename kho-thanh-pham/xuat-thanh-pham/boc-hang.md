@@ -21,7 +21,7 @@ Bốc hàng theo phiếu đề nghị xuất kho thành phẩm.
 
 ### 2. Các nút khác
 
-* **Cập nhật hàng 2 mã**: đồng bộ hàng 2 mã từ hệ thống.
+* **Cập nhật** (nút vàng cạnh **Tìm kiếm**): cập nhật dữ liệu.
 * **Gửi mail**: gửi báo cáo lô hàng xuất.
 * **In phiếu**: in Phiếu đề nghị xuất hàng khổ A4 kèm mã QR (dùng để quét ở bước [Xuất hàng](xuat-hang.md)).
 * **Xóa**: chỉ xóa được phiếu chưa xuất.
