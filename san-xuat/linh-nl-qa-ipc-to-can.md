@@ -7,7 +7,7 @@ Dành cho: QA-IPC, Tổ cân.
 ![Lĩnh NL](../.gitbook/assets/sx-linh-nl/1-danh-sach.png)
 
 * Chọn **Sản xuất** → **Lĩnh NL**. Tìm theo lệnh sản xuất hoặc nguyên liệu; **Cập nhật** để cập nhật dữ liệu, **Xuất Excel** để tải danh sách, **Cột** để ẩn / hiện cột.
-* Bấm mũi tên đầu dòng để xem chi tiết phiếu. Ở cột Thao tác có nút hình hộp và nút thùng rác để **Xóa** phiếu.
+* Bấm mũi tên đầu dòng để xem chi tiết phiếu. Ở cột Thao tác: nút xanh hình hộp để **Xuất nguyên liệu**, nút thùng rác để **Xóa** phiếu.
 
 ## Tạo phiếu đề nghị
 
