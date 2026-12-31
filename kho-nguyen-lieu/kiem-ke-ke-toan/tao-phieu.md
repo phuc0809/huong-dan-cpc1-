@@ -1,3 +1,7 @@
 # Tạo phiếu
 
-Giao diện và các bước thực hiện tương tự mục [Tạo phiếu Kiểm kê NB Kho NL](../kiem-ke-noi-bo/tao-phieu.md).
+![Quét mã tạo phiếu kiểm kê KT](../../.gitbook/assets/knl-kkkt-tao-phieu/1-quet-ma.png)
+
+* Hộp **Quét mã QR** hiện ra: bấm **Bắt đầu quét mã** để quét bằng camera, hoặc **Đọc mã từ ảnh**.
+* Hoặc quét / nhập mã tem vào ô bên dưới rồi nhấn Enter hay bấm **Nhận mã**.
+* Tích **Tự nhận từ súng quét sau 0,5 giây** để hệ thống tự nhận mã khi dùng súng quét.

@@ -4,6 +4,10 @@ description: "Tạo phiếu kiểm kê từng tem phụ liệu, so sánh số l�
 
 # Tạo phiếu
 
-Giao diện và các bước thực hiện tương tự mục [Tạo phiếu Kiểm kê NB Kho NL](../../kho-nguyen-lieu/kiem-ke-noi-bo/tao-phieu.md).
+> Ảnh chụp ở Kho nguyên liệu. Kho phụ liệu làm tương tự: chọn **Kho phụ liệu** → **Kiểm kê NB** → **Tạo phiếu**.
 
-![](../../.gitbook/assets/anh-cu/kho-phu-lieu-kiem-ke-noi-bo-tao-phieu-1.png)
+![Quét mã tạo phiếu](../../.gitbook/assets/knl-kknb-tao-phieu/1-quet-ma.png)
+
+* Bấm **Bắt đầu quét mã** để quét mã QR / Barcode bằng camera, hoặc **Đọc mã từ ảnh**.
+* Hoặc quét / nhập mã tem vào ô bên dưới rồi nhấn Enter hay bấm **Nhận mã**.
+* Tích **Tự nhận từ súng quét sau 0,5 giây** để hệ thống tự nhận mã khi dùng súng quét.
