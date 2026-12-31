@@ -2,7 +2,7 @@
 description: "Cơ điện: ghi dữ liệu máy xử lý nước, áp lực tank Nitơ, thông báo rửa và cài đặt cảnh báo."
 ---
 
-# 24. Cơ điện
+# 23. Cơ điện
 
 ## Màn hình chính
 
