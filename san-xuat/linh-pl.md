@@ -13,3 +13,5 @@ Xem phiếu xuất phụ liệu theo lệnh, lĩnh, trả phụ liệu dư (NTL)
   * Mũi tên đi lên: **Trả** phụ liệu dư.
   * Tick xanh: **Duyệt**.
   * Tick đỏ: **Hoàn tất lệnh**.
+
+Hộp **Lĩnh** và **Trả** tương tự [Phiếu lĩnh TP và Phiếu trả TP](linh-tp.md#phieu-linh-tp) ở trang Lĩnh TP.
