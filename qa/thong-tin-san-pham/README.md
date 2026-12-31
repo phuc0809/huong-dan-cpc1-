@@ -1,5 +1,5 @@
 ---
-description: "Khởi tạo và quản lý thông tin sản phẩm: Khởi tạo, Data SP."
+description: "Khởi tạo và quản lý thông tin sản phẩm."
 ---
 
 # Thông tin sản phẩm
