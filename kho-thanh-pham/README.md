@@ -1,7 +1,8 @@
 # 4. Kho thành phẩm
 
 * [Nhập TP](nhap-thanh-pham.md)
-* [Nhập trả lại thành phẩm](nhap-tra-lai-thanh-pham.md)
+* [Nhập BTP](nhap-btp.md)
+* [Nhập trả lại TP](nhap-tra-lai-thanh-pham.md)
 * [Xuất thành phẩm](xuat-thanh-pham/README.md)
 * [Thống kê](thong-ke.md)
 * [Kiểm kho](kiem-kho.md)
