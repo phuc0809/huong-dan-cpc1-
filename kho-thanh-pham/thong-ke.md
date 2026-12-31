@@ -2,7 +2,9 @@
 
 Báo cáo tổng hợp Nhập – Xuất – Tồn kho thành phẩm.
 
-* Chọn mục **Thống kê**, lọc theo Thành phẩm, Số lô, Vị trí, Hạn dùng.
-* Mỗi dòng hiển thị Lượng nhập, Lượng xuất, Lượng tồn; bấm biểu tượng để tải PKN.
-* Mở rộng dòng để xem danh sách tem. Bấm **Quét QR** để xem nhanh thông tin tem.
-* Chọn **Xuất Excel** (có dòng Tổng).
+![Thống kê](../.gitbook/assets/ktp-thong-ke/1-thong-ke.png)
+
+* Chọn mục **Thống kê**, tìm theo số chứng từ; lọc theo Thành phẩm, Số lô, Vị trí, Hạn dùng (có lựa chọn kiểm tra cận date).
+* Mỗi dòng hiển thị Lượng nhập, Lượng xuất, Lượng tồn; bấm biểu tượng thư mục ở cột **PKN** để mở phiếu kiểm nghiệm.
+* Bấm mũi tên đầu dòng để mở **Danh sách tem**. Nút mã QR cạnh nút **Tải lại** dùng để quét mã.
+* Chọn **Xuất Excel** (có dòng Tổng); nút **Cột** để ẩn / hiện cột.
