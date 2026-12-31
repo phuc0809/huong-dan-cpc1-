@@ -336,6 +336,7 @@
   * [Kiểm kho](vat-tu-tieu-hao/kiem-kho.md)
   * [Vị trí](vat-tu-tieu-hao/vi-tri.md)
   * [Danh mục](vat-tu-tieu-hao/danh-muc.md)
+* [24. Cơ điện](co-dien.md)
 
 ## Hướng dẫn sử dụng đề nghị thanh toán (sanxuat)
 
