@@ -89,6 +89,7 @@
   * [Cài đặt](kho-thanh-pham/cai-dat/README.md)
     * [Quy cách](kho-thanh-pham/cai-dat/quy-cach.md)
     * [Cài đặt](kho-thanh-pham/cai-dat/cai-dat.md)
+    * [Hàng chặn xuất](kho-thanh-pham/cai-dat/hang-chan-xuat.md)
 * [5. Báo cáo lỗi](bao-cao-loi/README.md)
   * [Tạo báo cáo lỗi](bao-cao-loi/tao-bao-cao.md)
   * [Xử lý báo cáo lỗi](bao-cao-loi/xu-ly-ticket/README.md)

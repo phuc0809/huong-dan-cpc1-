@@ -1,3 +1,5 @@
 # Cài đặt
 
-Mục này hiện chưa có cấu hình.
+{% hint style="info" %}
+Mục này đang phát triển.
+{% endhint %}
