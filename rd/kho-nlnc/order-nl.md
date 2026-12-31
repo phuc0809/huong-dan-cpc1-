@@ -13,7 +13,7 @@
 
 * Bấm **Thêm mới** để mở **Thêm mới phiếu order**.
 * Chọn **Người thực hiện**, nhập **Lý do xuất** (dùng làm diễn giải khi đẩy FAST) và **Ghi chú**.
-* Chọn **Nguyên liệu**. Nguyên liệu đã chọn hiện ở **Danh sách nguyên liệu**, nhập số lượng cho từng dòng.
+* Gõ để tìm và chọn **Vật tư** (có nút **Bốc lô** bên cạnh). Vật tư đã chọn hiện ở **Danh sách vật tư**, nhập số lượng cho từng dòng.
 * Chọn **Xác nhận** để lưu.
 
 ![Thêm mới phiếu order](../../.gitbook/assets/rd-kho-nlnc-order-nl/2-them-moi.png)
