@@ -4,8 +4,14 @@ Bốc hàng theo phiếu đề nghị xuất kho thành phẩm.
 
 ### 1. Bốc hàng
 
+![Danh sách phiếu bốc hàng](../../.gitbook/assets/ktp-boc-hang/1-danh-sach.png)
+
 * Chọn mục **Xuất TP** → **Bốc hàng**, tìm phiếu đề nghị xuất cần xử lý.
-* Bấm **Bốc hàng** trên dòng phiếu. Hệ thống hiển thị danh sách hàng cần: Mã, Tên, Số lô, Vị trí cần lấy, Lượng cần, Quy cách, Đã lấy, Chênh lệch.
+* Bấm nút mũi tên (**Bốc hàng**) ở cột **Thao tác** để mở hộp **Phiếu bốc lô thành phẩm**.
+
+![Phiếu bốc lô thành phẩm](../../.gitbook/assets/ktp-boc-hang/2-phieu-boc-lo.png)
+
+* Hệ thống hiển thị danh sách hàng cần: Mã, Tên, Số lô, Vị trí cần lấy, Lượng cần, Quy cách, Đã lấy, Chênh lệch.
 * Bấm vào từng vị trí để xem danh sách tem còn tồn tại vị trí đó.
 * Quét **Mã giỏ hàng**, sau đó chọn chế độ quét:\
   \+ **Tem**: quét từng tem kiện (12 ký tự).\
