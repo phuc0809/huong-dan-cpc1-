@@ -36,7 +36,7 @@
 * [3. Kho phụ liệu](kho-phu-lieu/README.md)
   * [Phiếu mua](kho-phu-lieu/phieu-mua.md)
   * [Nhập phụ liệu](kho-phu-lieu/nhap-phu-lieu.md)
-  * [Kiểm phụ liệu](kho-phu-lieu/kiem-phu-lieu.md)
+  * [Kiểm PL](kho-phu-lieu/kiem-phu-lieu.md)
   * [Xuất phụ liệu](kho-phu-lieu/xuat-phu-lieu/README.md)
     * [Kiểm nghiệm](kho-phu-lieu/xuat-phu-lieu/kiem-nghiem.md)
     * [Sản xuất](kho-phu-lieu/xuat-phu-lieu/san-xuat.md)
