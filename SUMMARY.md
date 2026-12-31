@@ -261,7 +261,7 @@
   * [Báo cáo](san-xuat/bao-cao/README.md)
     * [Sử dụng nước](san-xuat/bao-cao/su-dung-nuoc.md)
     * [Tiến độ SX](san-xuat/bao-cao/tien-do-sx.md)
-  * [In nhãn kiện](san-xuat/in-nhan-kien.md)
+  * [Nhãn kiện XK](san-xuat/nhan-kien-xk.md)
   * [Cài đặt](san-xuat/cai-dat.md)
 * [15. Báo cáo ca](bao-cao-ca/README.md)
   * [Cá nhân](bao-cao-ca/ca-nhan.md)
