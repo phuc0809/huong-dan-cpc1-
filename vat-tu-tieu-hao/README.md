@@ -2,7 +2,7 @@
 description: "Quản lý nhập, xuất, kiểm kho vật tư tiêu hao và cột lọc."
 ---
 
-# 22. Vật tư tiêu hao
+# 21. Vật tư tiêu hao
 
 * [Nhập kho](nhap-kho.md): Nhập lô vật tư tiêu hao / cột lọc và quản lý tem lô nhập.
 * [Xuất kho](xuat-kho.md): Xuất vật tư tiêu hao / cột lọc theo tem.
