@@ -4,9 +4,13 @@ Tra cứu tồn kho thành phẩm theo 3 góc nhìn.
 
 ### 1. Theo tem
 
-* Lọc nhanh **Hàng còn tồn** hoặc **Hàng cận date**; lọc theo Mã tem, Thành phẩm, Số lô, Vị trí, Kho, Hạn dùng.
-* Mở rộng tem để xem lịch sử Nhập/Xuất.
-* **Chỉnh sửa** số lượng, vị trí, ghi chú hoặc **Xóa** tem khi cần.
+![Kiểm kho theo tem](../.gitbook/assets/ktp-kiem-kho/1-kiem-kho.png)
+
+* Chọn kiểu xem ở ô đầu trang: **Theo tem**, **Theo lô** hoặc **Theo mã hàng**.
+* Bấm **Hàng hóa còn tồn** để chỉ xem tem còn tồn; lọc theo Mã tem (có nút quét mã), Thành phẩm, Số lô, Hạn dùng (từ ngày – đến ngày), Vị trí, Kho, Ghi chú.
+* Bấm mũi tên đầu dòng để mở **Chi tiết lịch sử nhập/xuất** của tem; bấm **Xuất Excel chi tiết** để tải lịch sử.
+* Bấm nhãn **Tem** màu xanh ở cột Lượng tồn để xem danh sách tem.
+* Ở cột Thao tác: nút bút để **Sửa** tem (số lượng, vị trí, ghi chú), nút thùng rác để **Xóa** tem.
 
 ### 2. Theo lô
 
