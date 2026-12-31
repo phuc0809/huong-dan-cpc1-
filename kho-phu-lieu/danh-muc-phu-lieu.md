@@ -5,10 +5,9 @@ Danh sách tổng hợp thông tin các phụ liệu có trong kho.
 ![Danh mục PL](../.gitbook/assets/kpl-danh-muc/1-danh-sach.png)
 
 * Chọn mục **Danh mục PL** để xem toàn bộ danh mục phụ liệu.
-* Thanh công cụ: ô **Phụ liệu**, **Tìm kiếm**, **Thêm mới**, **Gửi mẫu ngoài**, **Cập nhật**, **Xuất Excel**.
+* Thanh công cụ: ô **Phụ liệu**, **Tìm kiếm**, **Thêm mới**, **Gửi mẫu ngoài** (lọc các phụ liệu gửi mẫu ngoài), **Cập nhật**, **Xuất Excel**.
 * Lọc theo **Người phụ trách** và **Loại** (Bao bì cấp 1, Bao bì cấp 2, Khác) ở ô dưới tên cột.
 * Cột **Thao tác**: nút bút là **Sửa**, nút xanh lá là **Gán người phụ trách**, nút thùng rác là **Xóa**.
-* Tick **Gửi mẫu ngoài** nếu phụ liệu cần gửi mẫu kiểm nghiệm bên ngoài.
 
 ### Thêm mới phụ liệu
 
