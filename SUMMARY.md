@@ -242,6 +242,7 @@
   * [Thanh toán](ke-hoach/nha-cung-cap/thanh-toan.md)
 * [12. Kế toán](ke-toan/README.md)
   * [Hóa đơn](ke-toan/hoa-don.md)
+  * [Bàn giao chứng từ](ke-toan/ban-giao-chung-tu.md)
   * [ĐCT-ĐCG](ke-toan/dct-dcg/README.md)
     * [Nguyên liệu](ke-toan/dct-dcg/nguyen-lieu.md)
     * [Phụ liệu](ke-toan/dct-dcg/phu-lieu.md)
