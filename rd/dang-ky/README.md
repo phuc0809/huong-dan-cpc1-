@@ -1,12 +1,12 @@
 ---
-description: "Nghiệp vụ đăng ký thuốc: Order, TTNL, HPHLS, DMF, Data NL, Rà soát và sản phẩm đăng ký."
+description: "Nghiệp vụ đăng ký thuốc: Order, DMF, Data NL và sản phẩm đăng ký."
 ---
 
 # NL đăng ký
 
-* Chọn **RD** → **NL đăng ký**, chọn loại phiếu: **Order**, **Order TTNL**, **Order HPHLS**, **Order DMF** hoặc **Rà soát**.
+* Chọn **RD** → **NL đăng ký**, chọn loại phiếu: **Order** hoặc **Order DMF**.
 * Bấm **Thêm mới**, nhập thông tin nguyên liệu, chọn **Xác nhận**.
-* Bộ phận liên quan đánh giá TTNL, xác nhận hoàn thành HPHLS, rà soát giấy tờ & DMF.
+* Bộ phận liên quan rà soát giấy tờ & DMF.
 * **Sản phẩm ĐK**: tạo phiếu đề xuất sản phẩm; sau khi duyệt, sản phẩm xuất hiện trong **Danh mục**.
 
 Các trang:
