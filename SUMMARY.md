@@ -229,7 +229,6 @@
   * [Thông báo](ke-hoach/nha-cung-cap/thong-bao.md)
   * [Thông tin sản phẩm](ke-hoach/thong-tin-san-pham/README.md)
     * [Khởi tạo](ke-hoach/thong-tin-san-pham/khoi-tao.md)
-    * [Data SP](ke-hoach/thong-tin-san-pham/data-sp.md)
   * [COA](ke-hoach/nha-cung-cap/coa.md)
   * [Đánh giá NCC](ke-hoach/nha-cung-cap/danh-gia-ncc/README.md)
     * [Rà soát](ke-hoach/nha-cung-cap/danh-gia-ncc/ra-soat.md)
