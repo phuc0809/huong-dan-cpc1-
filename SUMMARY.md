@@ -43,7 +43,7 @@
     * [Hư hao](kho-phu-lieu/xuat-phu-lieu/hu-hao.md)
     * [Xuất lẻ](kho-phu-lieu/xuat-phu-lieu/xuat-le.md)
     * [Thống kê](kho-phu-lieu/xuat-phu-lieu/thong-ke.md)
-  * [Danh mục phụ liệu](kho-phu-lieu/danh-muc-phu-lieu.md)
+  * [Danh mục PL](kho-phu-lieu/danh-muc-phu-lieu.md)
   * [Kiểm kho](kho-phu-lieu/kiem-kho.md)
   * [Thống kê](kho-phu-lieu/thong-ke.md)
   * [Kiểm kê nội bộ](kho-phu-lieu/kiem-ke-noi-bo/README.md)
