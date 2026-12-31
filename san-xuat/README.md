@@ -9,6 +9,7 @@ description: "Các nghiệp vụ tại xưởng: lĩnh nguyên phụ liệu, ki�
 * [Ra lẻ NL](ra-le-nl.md)
 * [Lĩnh PL](linh-pl.md)
 * [Lĩnh TP](linh-tp.md)
+* [Trả hồ sơ](tra-ho-so.md)
 * [Pallet](pallet.md)
 * [Mã thùng TP](ma-thung-tp.md)
 * [In nhãn kiện](in-nhan-kien.md)

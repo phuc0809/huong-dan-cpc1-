@@ -254,6 +254,7 @@
   * [Ra lẻ NL](san-xuat/ra-le-nl.md)
   * [Lĩnh PL](san-xuat/linh-pl.md)
   * [Lĩnh TP](san-xuat/linh-tp.md)
+  * [Trả hồ sơ](san-xuat/tra-ho-so.md)
   * [Pallet](san-xuat/pallet.md)
   * [Mã thùng TP](san-xuat/ma-thung-tp.md)
   * [In nhãn kiện](san-xuat/in-nhan-kien.md)
