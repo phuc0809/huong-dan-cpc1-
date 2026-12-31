@@ -70,6 +70,7 @@
       * [Kiểm tra xe](kho-thanh-pham/xuat-thanh-pham/bao-cao/kiem-tra-xe.md)
       * [Giao nhận](kho-thanh-pham/xuat-thanh-pham/bao-cao/giao-nhan.md)
       * [Đóng hàng lạnh](kho-thanh-pham/xuat-thanh-pham/bao-cao/dong-hang-lanh.md)
+  * [Danh mục TP](kho-thanh-pham/danh-muc-tp.md)
   * [Thống kê](kho-thanh-pham/thong-ke.md)
   * [Kiểm kho](kho-thanh-pham/kiem-kho.md)
   * [Vị trí](kho-thanh-pham/vi-tri.md)

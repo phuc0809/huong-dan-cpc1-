@@ -4,6 +4,7 @@
 * [Nhập BTP](nhap-btp.md)
 * [Nhập trả lại TP](nhap-tra-lai-thanh-pham.md)
 * [Xuất thành phẩm](xuat-thanh-pham/README.md)
+* [Danh mục TP](danh-muc-tp.md)
 * [Thống kê](thong-ke.md)
 * [Kiểm kho](kiem-kho.md)
 * [Vị trí](vi-tri.md)
