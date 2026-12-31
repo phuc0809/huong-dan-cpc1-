@@ -1,5 +1,6 @@
 # 4. Kho thành phẩm
 
+* [Phiếu mua](phieu-mua.md)
 * [Nhập TP](nhap-thanh-pham.md)
 * [Nhập BTP](nhap-btp.md)
 * [Nhập trả lại TP](nhap-tra-lai-thanh-pham.md)
